@@ -12,7 +12,8 @@
 :root{--ink:#1d1a17;--paper:#faf7f2;--sand:#efe7da;--terra:#b5562f;--terra2:#d9774b;--muted:#6f665c;--line:#e2d8c8}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:clip}
+html,body{overflow-x:hidden;max-width:100%}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;position:relative}
 a{color:inherit}img{display:block;max-width:100%}
 h1,h2,h3,.logo{font-family:Montserrat,sans-serif}
 .wrap{max-width:1180px;margin:auto;padding:0 20px}
@@ -34,7 +35,7 @@ section{padding:84px 0}
 .topbar{background:var(--ink);color:#e9dfcf;font-size:13.5px}
 .topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px}
 .topbar a{text-decoration:none}.topbar span{opacity:.9}
-header{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header{position:sticky;top:0;z-index:50;background:#faf7f2;border-bottom:1px solid var(--line);transition:box-shadow .3s}
 header.sh{box-shadow:0 6px 24px rgba(0,0,0,.08)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
 .logo{font-size:21px;font-weight:800;letter-spacing:-.3px;text-decoration:none;display:flex;align-items:center;gap:10px}
@@ -48,9 +49,9 @@ header.sh{box-shadow:0 6px 24px rgba(0,0,0,.08)}
 @media(max-width:900px){
  .nav .btn,.topbar .hide{display:none}
  .burger{display:grid;place-items:center}
- .menu{position:fixed;inset:0 0 0 auto;width:min(82vw,330px);background:var(--ink);flex-direction:column;gap:0;padding:90px 28px 28px;transform:translateX(100%);transition:transform .35s ease;z-index:60}
+ .menu{position:fixed;inset:0 0 0 auto;width:min(82vw,330px);background:var(--ink);flex-direction:column;gap:0;padding:90px 28px 28px;transform:translateX(100%);visibility:hidden;transition:transform .35s ease,visibility .35s;z-index:60;overflow-y:auto}
  .menu a{color:#f3ece0;font-size:20px;display:block;padding:14px 0;border-bottom:1px solid #3b352f}
- .menu.open{transform:none}
+ .menu.open{transform:none;visibility:visible}
  .menu .mcall{display:block;margin-top:24px}
  .close{display:block!important}
 }
