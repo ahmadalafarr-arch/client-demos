@@ -5,176 +5,260 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Lola Photographic Studio | Passport Photos & Portraits in Phoenix, AZ</title>
-<meta name="description" content="Passport and visa photos, portraits and product photography in downtown Phoenix. 327 E McDowell Rd. Call (602) 256-0628.">
+<meta name="description" content="Passport and visa photos, fingerprinting, portraits and product photography in downtown Phoenix. 327 E McDowell Rd. Call (602) 256-0628.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1d1a17;--paper:#faf7f2;--sand:#efe7da;--terra:#b5562f;--muted:#6f665c;--line:#e2d8c8}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-a{color:inherit}
-.demo{background:var(--ink);color:#f3ece0;font-size:13px;text-align:center;padding:8px 16px}
-.demo b{color:#f0b58f}
-header{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 24px}
-.logo{font-family:Montserrat,sans-serif;font-size:21px;font-weight:800;letter-spacing:-.3px;text-decoration:none}
-.logo span{color:var(--terra)}
-.nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
-.nav ul a{text-decoration:none;color:var(--muted)}.nav ul a:hover{color:var(--ink)}
-.btn{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
-.hero{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:72px 24px 64px}
-.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px;color:var(--terra);font-weight:600}
-h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(36px,5.2vw,58px);line-height:1.08;letter-spacing:-1px;margin:14px 0 18px}
-.lead{font-size:18px;color:var(--muted);max-width:520px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.facts{display:flex;gap:28px;margin-top:36px;font-size:14px;color:var(--muted)}
-.facts strong{display:block;font-family:Montserrat,sans-serif;font-size:26px;font-weight:800;color:var(--ink)}
-.frame{aspect-ratio:4/5;border-radius:4px;position:relative;overflow:hidden;background:
- radial-gradient(120% 80% at 70% 20%,#e9c9a8 0,#c98a5e 38%,#7a3e22 75%,#3b1f12 100%)}
-.frame img,.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.frame::after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.55)}
-.frame .tag{z-index:2;position:absolute;left:28px;bottom:26px;color:#fff;font-size:13px;letter-spacing:2px;text-transform:uppercase}
-section{padding:80px 24px}
-.wrap{max-width:1120px;margin:auto}
-h2{font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,40px);letter-spacing:-.5px;line-height:1.1;margin:10px 0 14px}
+:root{--ink:#1d1a17;--paper:#faf7f2;--sand:#efe7da;--terra:#b5562f;--terra2:#d9774b;--muted:#6f665c;--line:#e2d8c8}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+h1,h2,h3,.logo{font-family:Montserrat,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--terra);color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{background:var(--terra2);transform:translateY(-2px);box-shadow:0 10px 24px rgba(181,86,47,.3)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.ghost:hover{background:var(--ink);color:#fff}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;color:var(--terra);font-weight:700}
+h2{font-weight:800;font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.5px;margin:10px 0 14px}
 .sub{color:var(--muted);max-width:620px}
-.services{background:var(--sand)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
-.card{background:var(--paper);padding:30px 26px;border-radius:4px;border:1px solid var(--line)}
-.card .ic{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#f3ece0;display:grid;place-items:center;font-size:20px;margin-bottom:18px}
-.card h3{font-family:Montserrat,sans-serif;font-size:21px;font-weight:600;margin-bottom:8px}
-.card p{color:var(--muted);font-size:15px}
-.card ul{margin-top:12px;padding-left:18px;color:var(--muted);font-size:14px}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px;margin-top:40px}
-.ph{position:relative;overflow:hidden;border-radius:4px}
-.ph span{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(29,26,23,.72);color:#fff;font-size:12px;letter-spacing:1px;text-transform:uppercase;padding:5px 10px;border-radius:999px}
-.ph img{transition:transform .6s}.ph:hover img{transform:scale(1.05)}
-.ph:nth-child(1){grid-row:span 2;background:linear-gradient(160deg,#d9b48f,#8a4a2b)}
-.ph:nth-child(2){background:linear-gradient(160deg,#c7c2b8,#5e5a53)}
-.ph:nth-child(3){background:linear-gradient(160deg,#e8d3bb,#b07a52)}
-.ph:nth-child(4){grid-row:span 2;background:linear-gradient(160deg,#9aa39b,#3c4440)}
-.ph:nth-child(5){background:linear-gradient(160deg,#ecdcc8,#a66a45)}
-.ph:nth-child(6){background:linear-gradient(160deg,#b9a690,#4a3a2c)}
-.note{font-size:13px;color:var(--muted);margin-top:14px;font-style:italic}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px;counter-reset:s}
-.step{border-top:1.5px solid var(--ink);padding-top:18px}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:Montserrat,sans-serif;font-weight:800;font-size:30px;color:var(--terra)}
-.step h3{font-size:18px;margin:6px 0}
-.step p{color:var(--muted);font-size:15px}
-.trust{background:var(--ink);color:#f3ece0;text-align:center}
-.trust h2{color:#fff}.trust .sub{color:#cfc5b6;margin:auto}
-.trust .btn{margin-top:26px}
-.marq{overflow:hidden;margin-top:34px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;gap:18px;width:max-content;animation:slide 60s linear infinite}
-.marq:hover .track{animation-play-state:paused}
-@keyframes slide{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-.rv{width:320px;flex:none;background:#2a2622;border:1px solid #3b352f;border-radius:6px;padding:22px;text-align:left}
-.stars{color:#f0b58f;letter-spacing:2px;font-size:15px}
-.rv blockquote{margin:10px 0 14px;color:#f3ece0;font-size:15.5px;line-height:1.5}
-.rv figcaption{font-weight:600;color:#fff;font-size:14px}.rv small{color:#a99e8f;font-weight:400}
-.src{font-size:13px;color:#a99e8f;margin-top:16px}
-@media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.info p{margin:10px 0;color:var(--muted)}.info strong{color:var(--ink)}
-form{background:var(--sand);padding:28px;border-radius:4px;display:grid;gap:12px}
-input,select,textarea{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;width:100%}
-textarea{min-height:110px;resize:vertical}
-.map{margin-top:18px;border:0;width:100%;height:260px;border-radius:4px;filter:grayscale(.3)}
-footer{border-top:1px solid var(--line);padding:30px 24px;text-align:center;font-size:14px;color:var(--muted)}
-.callbar{display:none}
-@media(max-width:860px){
- .nav ul,.nav .btn{display:none}.hero{grid-template-columns:1fr;padding-top:40px}.frame{aspect-ratio:16/11}
- .grid,.steps,.marq{overflow:hidden;margin-top:34px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;gap:18px;width:max-content;animation:slide 60s linear infinite}
-.marq:hover .track{animation-play-state:paused}
-@keyframes slide{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-.rv{width:320px;flex:none;background:#2a2622;border:1px solid #3b352f;border-radius:6px;padding:22px;text-align:left}
-.stars{color:#f0b58f;letter-spacing:2px;font-size:15px}
-.rv blockquote{margin:10px 0 14px;color:#f3ece0;font-size:15.5px;line-height:1.5}
-.rv figcaption{font-weight:600;color:#fff;font-size:14px}.rv small{color:#a99e8f;font-weight:400}
-.src{font-size:13px;color:#a99e8f;margin-top:16px}
-@media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
-.visit{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
- .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--terra);color:#fff;justify-content:center;padding:14px;font-weight:600;text-decoration:none}
- footer{padding-bottom:80px}}
+section{padding:84px 0}
+.rev{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.rev.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="demo"><b>Design preview</b> prepared for Lola Photographic Studio by Ahmad Alafar. Not the official website. Sample photos are placeholders.</div>
-<header><nav class="nav">
- <a class="logo" href="#">Lola <span>Photographic</span></a>
- <ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#how">How it works</a></li><li><a href="#visit">Visit</a></li></ul>
- <a class="btn" href="tel:+16022560628">Call (602) 256-0628</a>
-</nav></header>
 
-<div class="hero">
- <div>
+<style>
+.demo{background:#000;color:#e9dfcf;font-size:12.5px;text-align:center;padding:6px 14px}.demo b{color:#f0b58f}
+.topbar{background:var(--ink);color:#e9dfcf;font-size:13.5px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px}
+.topbar a{text-decoration:none}.topbar span{opacity:.9}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.sh{box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{font-size:21px;font-weight:800;letter-spacing:-.3px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:50%;background:var(--terra);display:grid;place-items:center;font-style:normal;color:#fff;font-size:15px}
+.logo span{color:var(--terra)}
+.menu{display:flex;gap:26px;list-style:none;font-size:15px;font-weight:500}
+.menu a{text-decoration:none;color:var(--muted);position:relative;padding:4px 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--terra);transition:width .3s}
+.menu a:hover{color:var(--ink)}.menu a:hover::after{width:100%}
+.burger{display:none;width:44px;height:44px;border:1.5px solid var(--ink);border-radius:10px;background:none;cursor:pointer;font-size:20px}
+@media(max-width:900px){
+ .nav .btn,.topbar .hide{display:none}
+ .burger{display:grid;place-items:center}
+ .menu{position:fixed;inset:0 0 0 auto;width:min(82vw,330px);background:var(--ink);flex-direction:column;gap:0;padding:90px 28px 28px;transform:translateX(100%);transition:transform .35s ease;z-index:60}
+ .menu a{color:#f3ece0;font-size:20px;display:block;padding:14px 0;border-bottom:1px solid #3b352f}
+ .menu.open{transform:none}
+ .menu .mcall{display:block;margin-top:24px}
+ .close{display:block!important}
+}
+.menu .mcall,.close{display:none}
+.close{position:absolute;top:22px;right:22px;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:55}.shade.on{opacity:1;pointer-events:auto}
+</style>
+<div class="demo"><b>Design preview</b> prepared for Lola Photographic Studio by Ahmad Alafar · Not the official website · Sample photos</div>
+<div class="topbar"><div class="wrap"><span>📍 327 E McDowell Rd, Phoenix, AZ 85004</span><span class="hide">Passport photos · Fingerprinting · Portraits</span><a href="tel:+16022560628">📞 (602) 256-0628</a></div></div>
+<header id="hdr"><div class="wrap nav">
+ <a class="logo" href="#top"><i>L</i>Lola <span>Photographic</span></a>
+ <ul class="menu" id="menu">
+  <button class="close" id="close" aria-label="Close menu">×</button>
+  <li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#how">How it works</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Contact</a></li>
+  <li class="mcall"><a class="btn" href="tel:+16022560628" style="color:#fff;border:0">Call (602) 256-0628</a></li>
+ </ul>
+ <a class="btn" href="tel:+16022560628">Call to book</a>
+ <button class="burger" id="burger" aria-label="Open menu">☰</button>
+</div></header>
+<div class="shade" id="shade"></div>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(90% 70% at 85% 10%,#f6e2cf 0,transparent 60%),var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+h1{font-weight:800;font-size:clamp(36px,5.4vw,60px);line-height:1.06;letter-spacing:-1.2px;margin:14px 0 18px}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,#f3c9a9 62%)}
+.lead{font-size:18px;color:var(--muted);max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:32px;margin-top:38px;font-size:14px;color:var(--muted)}
+.facts strong{display:block;font-family:Montserrat;font-size:30px;font-weight:800;color:var(--ink)}
+.pic{position:relative}
+.frame{aspect-ratio:4/5;border-radius:18px;overflow:hidden;position:relative;background:radial-gradient(120% 80% at 70% 20%,#e9c9a8 0,#c98a5e 38%,#7a3e22 75%,#3b1f12 100%);box-shadow:0 30px 60px rgba(60,30,15,.25)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.1)}}
+.badge{position:absolute;left:-22px;bottom:34px;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 14px 34px rgba(0,0,0,.15);display:flex;gap:12px;align-items:center;animation:float 4s ease-in-out infinite}
+.badge b{font-family:Montserrat;font-size:24px}.badge small{display:block;color:var(--muted);font-size:12.5px;line-height:1.3}
+.badge2{left:auto;right:-16px;top:30px;bottom:auto;animation-delay:-2s;background:var(--ink);color:#fff}.badge2 small{color:#cbbfae}
+@keyframes float{50%{transform:translateY(-10px)}}
+.dot{width:10px;height:10px;border-radius:50%;background:#3fae64;box-shadow:0 0 0 0 rgba(63,174,100,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(63,174,100,0)}100%{box-shadow:0 0 0 0 rgba(63,174,100,0)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:36px}.frame{aspect-ratio:4/3.4}.badge{left:12px}.badge2{right:12px}.facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.facts strong{font-size:22px}}
+</style>
+<div class="hero" id="top"><div class="wrap">
+ <div class="rev">
   <div class="eyebrow">Downtown Phoenix photo studio</div>
-  <h1>Passport photos and portraits, done right the first time.</h1>
-  <p class="lead">A friendly, long-established studio on McDowell Road. Walk in for passport and visa photos, or book a portrait or product session.</p>
-  <div class="cta"><a class="btn" href="tel:+16022560628">Call to book</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=327+E+McDowell+Rd,+Phoenix,+AZ+85004" target="_blank" rel="noopener">Get directions</a></div>
-  <div class="facts"><div><strong>100+</strong>Google reviews</div><div><strong>15+</strong>years in business</div><div><strong>Phoenix</strong>327 E McDowell Rd</div></div>
+  <h1>Passport photos and portraits, <em>done right</em> the first time.</h1>
+  <p class="lead">A friendly, long-established studio on McDowell Road. Walk in for passport and visa photos or fingerprinting, or book a portrait or product session.</p>
+  <div class="cta"><a class="btn" href="tel:+16022560628">📞 Call to book</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=327+E+McDowell+Rd,+Phoenix,+AZ+85004" target="_blank" rel="noopener">Get directions</a></div>
+  <div class="facts"><div><strong data-n="100">0</strong>Google reviews</div><div><strong data-n="15">0</strong>years in business</div><div><strong>Phoenix</strong>327 E McDowell Rd</div></div>
  </div>
- <div class="frame"><img src="https://images.pexels.com/photos/4268512/pexels-photo-4268512.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Bright photo studio with lighting equipment" onerror="this.remove()"><span class="tag">Studio on McDowell Rd</span></div>
-</div>
+ <div class="pic rev">
+  <div class="frame"><img src="https://images.pexels.com/photos/4268512/pexels-photo-4268512.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Bright photo studio with lighting equipment" onerror="this.remove()"></div>
+  <div class="badge"><b>100+</b><small>customer reviews<br>on Google</small></div>
+  <div class="badge badge2"><span class="dot"></span><small style="color:#fff;font-weight:600">Walk-ins welcome<br><span style="color:#cbbfae;font-weight:400">for passport photos</span></small></div>
+ </div>
+</div></div>
 
+<style>
+.ticker{background:var(--terra);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:Montserrat;font-weight:700;font-size:15px;letter-spacing:.5px}
+.ticker div{display:inline-block;animation:tk 30s linear infinite}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+<div class="ticker"><div>US passport photos · Visa photos · Canadian passport photos · Fingerprinting · Headshots · Family portraits · Product photos · Prints · US passport photos · Visa photos · Canadian passport photos · Fingerprinting · Headshots · Family portraits · Product photos · Prints · </div></div>
+
+<style>
+.services{background:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(60,30,15,.12)}
+.card .im{height:190px;position:relative;background:linear-gradient(160deg,#d9b48f,#8a4a2b)}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .bd{padding:24px}
+.card h3{font-size:20px;font-weight:700;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.card ul{margin-top:12px;list-style:none;font-size:14.5px}.card li{padding:5px 0;border-top:1px dashed var(--line)}.card li::before{content:"✓";color:var(--terra);font-weight:700;margin-right:8px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
 <section class="services" id="services"><div class="wrap">
- <div class="eyebrow">Services</div>
- <h2>Everything you need, in one studio</h2>
- <p class="sub">From official ID photos to portraits and product images for your business.</p>
+ <div class="rev"><div class="eyebrow">Services</div><h2>Everything you need, in one studio</h2><p class="sub">From official ID photos and fingerprinting to portraits and product images for your business.</p></div>
  <div class="grid">
-  <div class="card"><div class="ic">ID</div><h3>Passport &amp; Visa Photos</h3><p>Photos sized and lit for official requirements, ready while you wait.</p><ul><li>US passport &amp; renewals</li><li>Visa and consulate photos</li><li>Other ID documents</li><li>Fingerprinting</li></ul></div>
-  <div class="card"><div class="ic">P</div><h3>Portraits</h3><p>Individual, family and professional portraits in a relaxed studio setting.</p><ul><li>Headshots</li><li>Family &amp; couples</li><li>Special life moments</li></ul></div>
-  <div class="card"><div class="ic">B</div><h3>Product &amp; Business</h3><p>Clean, well-lit images of products and objects for advertising and online use.</p><ul><li>Product photos</li><li>Advertising images</li><li>Prints for framing</li></ul></div>
+  <div class="card rev"><div class="im"><img loading="lazy" src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" onerror="this.remove()"></div><div class="bd"><h3>Passport, Visa &amp; ID</h3><p>Photos sized and lit for official requirements, ready while you wait.</p><ul><li>US passport &amp; renewals</li><li>Canadian &amp; other passports</li><li>Visa and consulate photos</li><li>Fingerprinting</li></ul></div></div>
+  <div class="card rev"><div class="im"><img loading="lazy" src="https://images.pexels.com/photos/1028927/pexels-photo-1028927.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" onerror="this.remove()"></div><div class="bd"><h3>Portraits</h3><p>Individual, family and professional portraits in a relaxed studio setting.</p><ul><li>Headshots</li><li>Family &amp; couples</li><li>Special life moments</li></ul></div></div>
+  <div class="card rev"><div class="im"><img loading="lazy" src="https://images.pexels.com/photos/1391786/pexels-photo-1391786.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" onerror="this.remove()"></div><div class="bd"><h3>Product &amp; Business</h3><p>Clean, well-lit images of products and objects for advertising and online use.</p><ul><li>Product photos</li><li>Advertising images</li><li>Prints for framing</li></ul></div></div>
  </div>
 </div></section>
 
+<style>
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:14px;margin-top:40px}
+.ph{position:relative;overflow:hidden;border-radius:14px;background:linear-gradient(160deg,#d9b48f,#8a4a2b)}
+.ph.tall{grid-row:span 2}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}.ph:hover img{transform:scale(1.07)}
+.ph span{position:absolute;left:12px;bottom:12px;background:rgba(29,26,23,.75);color:#fff;font-size:12px;letter-spacing:1px;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.note{font-size:13px;color:var(--muted);margin-top:14px;font-style:italic}
+@media(max-width:900px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px}}
+</style>
 <section id="work"><div class="wrap">
- <div class="eyebrow">Recent work</div>
- <h2>A look inside the studio</h2>
- <div class="gallery"><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Headshots sample photo" onerror="this.remove()"><span>Headshots</span></div><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/1028927/pexels-photo-1028927.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Portraits sample photo" onerror="this.remove()"><span>Portraits</span></div><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/935969/pexels-photo-935969.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Professional sample photo" onerror="this.remove()"><span>Professional</span></div><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/7383646/pexels-photo-7383646.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Studio sample photo" onerror="this.remove()"><span>Studio</span></div><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/2744193/pexels-photo-2744193.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Portraits sample photo" onerror="this.remove()"><span>Portraits</span></div><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/1391786/pexels-photo-1391786.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Product sample photo" onerror="this.remove()"><span>Product</span></div></div>
+ <div class="rev"><div class="eyebrow">Recent work</div><h2>A look inside the studio</h2></div>
+ <div class="gallery"><div class="ph tall rev"><img loading="lazy" src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Headshots sample photo" onerror="this.remove()"><span>Headshots</span></div><div class="ph  rev"><img loading="lazy" src="https://images.pexels.com/photos/1028927/pexels-photo-1028927.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Portraits sample photo" onerror="this.remove()"><span>Portraits</span></div><div class="ph  rev"><img loading="lazy" src="https://images.pexels.com/photos/935969/pexels-photo-935969.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Professional sample photo" onerror="this.remove()"><span>Professional</span></div><div class="ph tall rev"><img loading="lazy" src="https://images.pexels.com/photos/7383646/pexels-photo-7383646.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Studio sample photo" onerror="this.remove()"><span>Studio</span></div><div class="ph  rev"><img loading="lazy" src="https://images.pexels.com/photos/2744193/pexels-photo-2744193.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Portraits sample photo" onerror="this.remove()"><span>Portraits</span></div><div class="ph  rev"><img loading="lazy" src="https://images.pexels.com/photos/1391786/pexels-photo-1391786.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Product sample photo" onerror="this.remove()"><span>Product</span></div></div>
  <p class="note">Sample photos from Pexels, used as placeholders. Your own work replaces them once you approve the design.</p>
 </div></section>
 
-<section class="services" id="how"><div class="wrap">
- <div class="eyebrow">How it works</div>
- <h2>Quick and easy</h2>
+<style>
+.how{background:var(--ink);color:#f3ece0}.how h2{color:#fff}.how .sub{color:#cbbfae}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.step{background:#2a2622;border:1px solid #3b352f;border-radius:16px;padding:28px;transition:transform .3s,border-color .3s}
+.step:hover{transform:translateY(-6px);border-color:var(--terra)}
+.step .n{width:52px;height:52px;border-radius:50%;background:var(--terra);display:grid;place-items:center;font-family:Montserrat;font-weight:800;font-size:20px;color:#fff;margin-bottom:16px}
+.step h3{font-size:19px;color:#fff;margin-bottom:6px}.step p{color:#cbbfae;font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" id="how"><div class="wrap">
+ <div class="rev"><div class="eyebrow">How it works</div><h2>Quick and easy</h2><p class="sub">Most passport photos take just a few minutes.</p></div>
  <div class="steps">
-  <div class="step"><h3>Call or walk in</h3><p>Call ahead for portraits; passport photos are quick walk-in service.</p></div>
-  <div class="step"><h3>Take your photos</h3><p>We guide you through poses and requirements so the result is right.</p></div>
-  <div class="step"><h3>Leave with your prints</h3><p>Get your printed or digital photos, ready to use.</p></div>
+  <div class="step rev"><div class="n">1</div><h3>Call or walk in</h3><p>Call ahead for portraits; passport photos are quick walk-in service.</p></div>
+  <div class="step rev"><div class="n">2</div><h3>Take your photos</h3><p>We guide you through poses and requirements so the result is right.</p></div>
+  <div class="step rev"><div class="n">3</div><h3>Leave with your prints</h3><p>Get your printed or digital photos, ready to use.</p></div>
  </div>
 </div></section>
 
-<section class="trust"><div class="wrap">
- <h2>What customers say</h2>
+<style>
+.reviews{background:linear-gradient(180deg,var(--sand),var(--paper));text-align:center}
+.reviews .sub{margin:auto}
+.marq{overflow:hidden;width:100%;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;gap:18px;width:max-content;animation:slide 55s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+@keyframes slide{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.rv{width:min(320px,78vw);flex:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;text-align:left;box-shadow:0 10px 24px rgba(60,30,15,.06)}
+.rv blockquote{margin-bottom:16px;font-size:15.5px;line-height:1.55}
+.rv figcaption{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}.rv small{color:var(--muted);font-weight:400}
+.av{width:34px;height:34px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-family:Montserrat;font-weight:800}
+.src{font-size:13px;color:var(--muted);margin:16px 0 22px}
+</style>
+<section class="reviews" id="reviews"><div class="wrap rev">
+ <div class="eyebrow">Reviews</div><h2>What customers say</h2>
  <p class="sub">More than 100 customers have reviewed the studio on Google.</p>
- <div class="marq"><div class="track"><figure class="rv"><blockquote>“Alex the owner is very welcoming and is a professional. I was in and out in no time.”</blockquote><figcaption>Manuel P. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Very professional and kind. Exactly the right size photo for my passport. Happy.”</blockquote><figcaption>Elvire S. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Best value for professional Canadian Passport Photos in Phoenix!”</blockquote><figcaption>Julie C. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Alex was super helpful and communicative both in person and over the phone.”</blockquote><figcaption>Dawson K. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Alex was careful to make sure both pics met the requirements of the respective consulates.”</blockquote><figcaption>Rose C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fast and good at their job. Had passport pics taken. Cheaper than the drug stores.”</blockquote><figcaption>Javier J. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Their prices are very reasonable, and the staff is very courteous.”</blockquote><figcaption>Eugene C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Excellent service and precise with whatever we needed!”</blockquote><figcaption>Neshay M. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Talented and patient photographer!”</blockquote><figcaption>Robert L. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fantastic experience at Lola Studios today.”</blockquote><figcaption>Ryan H. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Alex the owner is very welcoming and is a professional. I was in and out in no time.”</blockquote><figcaption>Manuel P. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Very professional and kind. Exactly the right size photo for my passport. Happy.”</blockquote><figcaption>Elvire S. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Best value for professional Canadian Passport Photos in Phoenix!”</blockquote><figcaption>Julie C. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Alex was super helpful and communicative both in person and over the phone.”</blockquote><figcaption>Dawson K. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Alex was careful to make sure both pics met the requirements of the respective consulates.”</blockquote><figcaption>Rose C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fast and good at their job. Had passport pics taken. Cheaper than the drug stores.”</blockquote><figcaption>Javier J. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Their prices are very reasonable, and the staff is very courteous.”</blockquote><figcaption>Eugene C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Excellent service and precise with whatever we needed!”</blockquote><figcaption>Neshay M. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Talented and patient photographer!”</blockquote><figcaption>Robert L. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fantastic experience at Lola Studios today.”</blockquote><figcaption>Ryan H. <small>· Google</small></figcaption></figure></div></div>
- <p class="src">Excerpts from public customer reviews on Google and Yelp.</p>
- <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Lola+Photographic+Studio+327+E+McDowell+Rd+Phoenix" target="_blank" rel="noopener">Read all reviews on Google</a>
-</div></section>
+</div>
+ <div class="marq"><div class="track"><figure class="rv"><blockquote>“Alex the owner is very welcoming and is a professional. I was in and out in no time.”</blockquote><figcaption><span class="av">M</span>Manuel P. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Very professional and kind. Exactly the right size photo for my passport. Happy.”</blockquote><figcaption><span class="av">E</span>Elvire S. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Best value for professional Canadian Passport Photos in Phoenix!”</blockquote><figcaption><span class="av">J</span>Julie C. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Alex was super helpful and communicative both in person and over the phone.”</blockquote><figcaption><span class="av">D</span>Dawson K. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Alex was careful to make sure both pics met the requirements of the respective consulates.”</blockquote><figcaption><span class="av">R</span>Rose C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fast and good at their job. Had passport pics taken. Cheaper than the drug stores.”</blockquote><figcaption><span class="av">J</span>Javier J. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Their prices are very reasonable, and the staff is very courteous.”</blockquote><figcaption><span class="av">E</span>Eugene C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Excellent service and precise with whatever we needed!”</blockquote><figcaption><span class="av">N</span>Neshay M. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Talented and patient photographer!”</blockquote><figcaption><span class="av">R</span>Robert L. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fantastic experience at Lola Studios today.”</blockquote><figcaption><span class="av">R</span>Ryan H. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Alex the owner is very welcoming and is a professional. I was in and out in no time.”</blockquote><figcaption><span class="av">M</span>Manuel P. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Very professional and kind. Exactly the right size photo for my passport. Happy.”</blockquote><figcaption><span class="av">E</span>Elvire S. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Best value for professional Canadian Passport Photos in Phoenix!”</blockquote><figcaption><span class="av">J</span>Julie C. <small>· Yelp</small></figcaption></figure><figure class="rv"><blockquote>“Alex was super helpful and communicative both in person and over the phone.”</blockquote><figcaption><span class="av">D</span>Dawson K. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Alex was careful to make sure both pics met the requirements of the respective consulates.”</blockquote><figcaption><span class="av">R</span>Rose C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fast and good at their job. Had passport pics taken. Cheaper than the drug stores.”</blockquote><figcaption><span class="av">J</span>Javier J. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Their prices are very reasonable, and the staff is very courteous.”</blockquote><figcaption><span class="av">E</span>Eugene C. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Excellent service and precise with whatever we needed!”</blockquote><figcaption><span class="av">N</span>Neshay M. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Talented and patient photographer!”</blockquote><figcaption><span class="av">R</span>Robert L. <small>· Google</small></figcaption></figure><figure class="rv"><blockquote>“Fantastic experience at Lola Studios today.”</blockquote><figcaption><span class="av">R</span>Ryan H. <small>· Google</small></figcaption></figure></div></div>
+ <div class="wrap"><p class="src">Excerpts from public customer reviews on Google and Yelp.</p>
+ <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Lola+Photographic+Studio+327+E+McDowell+Rd+Phoenix" target="_blank" rel="noopener">Read all reviews on Google</a></div>
+</section>
 
-<section id="visit"><div class="wrap visit">
- <div class="info">
-  <div class="eyebrow">Visit us</div>
-  <h2>Find the studio</h2>
-  <p><strong>Address</strong><br>327 E McDowell Rd, Phoenix, AZ 85004</p>
-  <p><strong>Phone</strong><br><a href="tel:+16022560628">(602) 256-0628</a></p>
-  <p><strong>Hours</strong><br>Call for current opening hours</p>
-  <p><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=327+E+McDowell+Rd,+Phoenix,+AZ+85004" target="_blank" rel="noopener">Open in Google Maps</a></p>
+<style>
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.info .row{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
+.info .ic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--sand);display:grid;place-items:center;font-size:19px}
+.info strong{display:block}.info span{color:var(--muted)}
+form{background:var(--sand);padding:30px;border-radius:18px;display:grid;gap:12px}
+form h3{font-size:24px}
+input,select,textarea{font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--terra);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+@media(max-width:900px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="visit" id="visit"><div class="wrap">
+ <div class="info rev">
+  <div class="eyebrow">Visit us</div><h2>Find the studio</h2>
+  <div class="row"><div class="ic">📍</div><div><strong>Address</strong><span>327 E McDowell Rd, Phoenix, AZ 85004</span></div></div>
+  <div class="row"><div class="ic">📞</div><div><strong>Phone</strong><span><a href="tel:+16022560628">(602) 256-0628</a></span></div></div>
+  <div class="row"><div class="ic">🕘</div><div><strong>Hours</strong><span>Call for current opening hours</span></div></div>
+  <p style="margin-top:22px"><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=327+E+McDowell+Rd,+Phoenix,+AZ+85004" target="_blank" rel="noopener">Open in Google Maps</a></p>
  </div>
- <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo form: messages will go to your email after setup';">
-  <h3 style="font-family:Montserrat,sans-serif;font-size:28px">Send a message</h3>
-  <input placeholder="Your name" required><input type="email" placeholder="Email" required><input placeholder="Phone">
-  <select><option>Passport / visa photos</option><option>Portrait session</option><option>Product photos</option><option>Other</option></select>
-  <textarea placeholder="How can we help?"></textarea>
+ <form class="rev" id="f">
+  <h3>Send a message</h3>
+  <input id="fn" placeholder="Your name" required><input id="fe" type="email" placeholder="Email" required><input id="fp" placeholder="Phone">
+  <select id="fs"><option>Passport / visa photos</option><option>Fingerprinting</option><option>Portrait session</option><option>Product photos</option><option>Other</option></select>
+  <textarea id="fm" placeholder="How can we help?"></textarea>
   <button class="btn" type="submit">Send message</button>
  </form>
 </div></section>
 
-<footer>© Lola Photographic Studio · 327 E McDowell Rd, Phoenix, AZ · (602) 256-0628<br><small>Design preview by Ahmad Alafar</small></footer>
-<a class="callbar" href="tel:+16022560628">Call (602) 256-0628</a>
+<style>
+footer{background:var(--ink);color:#cbbfae;padding:64px 0 24px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{font-family:Montserrat;color:#fff;font-size:15px;margin-bottom:14px}
+footer ul{list-style:none}footer li{padding:5px 0}footer a{text-decoration:none}footer a:hover{color:#fff}
+footer .logo{color:#fff;margin-bottom:12px}
+.fbar{border-top:1px solid #3b352f;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+.callbar{display:none}
+.top{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;border:0;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}.top.on{opacity:1;pointer-events:auto}
+@media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fgrid>div:first-child{grid-column:1/-1}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:45;background:var(--terra);color:#fff;justify-content:center;padding:15px;font-weight:700;text-decoration:none}
+ footer{padding-bottom:90px}.top{bottom:78px}}
+</style>
+<footer><div class="wrap">
+ <div class="fgrid">
+  <div><a class="logo" href="#top"><i>L</i>Lola <span>Photographic</span></a><p>A friendly downtown Phoenix studio for passport photos, fingerprinting, portraits and product photography.</p></div>
+  <div><h4>Services</h4><ul><li><a href="#services">Passport &amp; visa photos</a></li><li><a href="#services">Fingerprinting</a></li><li><a href="#services">Portraits</a></li><li><a href="#services">Product photos</a></li></ul></div>
+  <div><h4>Studio</h4><ul><li><a href="#work">Our work</a></li><li><a href="#how">How it works</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Contact</a></li></ul></div>
+  <div><h4>Visit</h4><ul><li>327 E McDowell Rd</li><li>Phoenix, AZ 85004</li><li><a href="tel:+16022560628">(602) 256-0628</a></li></ul></div>
+ </div>
+ <div class="fbar"><span>© Lola Photographic Studio</span><span>Design preview by Ahmad Alafar</span></div>
+</div></footer>
+<a class="callbar" href="tel:+16022560628">📞 Call (602) 256-0628</a>
+<button class="top" id="toTop" aria-label="Back to top">↑</button>
+
+<script>
+{
+const $=id=>document.getElementById(id),menu=$('menu'),shade=$('shade');
+const tog=o=>{menu.classList.toggle('open',o);shade.classList.toggle('on',o)};
+$('burger').onclick=()=>tog(true);$('close').onclick=()=>tog(false);shade.onclick=()=>tog(false);
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>tog(false)));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-n]').forEach(el=>{const t=+el.dataset.n;let i=0;const s=setInterval(()=>{i+=Math.ceil(t/30);if(i>=t){i=t;clearInterval(s)}el.textContent=i+'+'},40)});
+addEventListener('scroll',()=>{$('hdr').classList.toggle('sh',scrollY>10);$('toTop').classList.toggle('on',scrollY>700)},{passive:true});
+$('toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+$('f').addEventListener('submit',e=>{e.preventDefault();e.target.querySelector('button').textContent='Demo form: messages go to your email after setup'});
+}
+</script>
 </body>
 </html>
