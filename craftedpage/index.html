@@ -219,11 +219,11 @@ h1 mark{background:linear-gradient(transparent 60%,var(--sun) 60%);color:inherit
  <div class="rev"><div class="kick" style="color:var(--sun)">Pricing</div><h2>Simple, honest prices</h2><p class="sub">One-time price for the design. Hosting and care are optional and you can cancel any time.</p></div>
  <div class="plans">
   <div class="plan rev"><h3>Starter</h3><p class="d">A polished one-page website</p><div class="price">$249<small> one-time</small></div>
-   <ul><li>One-page site (services, gallery, contact)</li><li>Mobile-friendly design</li><li>Tap-to-call and directions</li><li>Contact form to your email</li><li>2 rounds of changes</li></ul><a class="btn ghost" href="#contact">Start with a free preview</a></div>
+   <ul><li>One-page site (services, gallery, contact)</li><li>Mobile-friendly design</li><li>Tap-to-call and directions</li><li>Contact form to your email</li><li>2 rounds of changes</li></ul><a class="btn ghost" href="#contact" data-plan="Starter ($249)">Start with a free preview</a></div>
   <div class="plan best rev"><h3>Business</h3><p class="d">A full site for a growing business</p><div class="price">$499<small> one-time</small></div>
-   <ul><li>Up to 5 pages</li><li>Everything in Starter</li><li>Basic on-page SEO setup</li><li>Google Maps and reviews links</li><li>3 rounds of changes</li></ul><a class="btn" href="#contact">Start with a free preview</a></div>
+   <ul><li>Up to 5 pages</li><li>Everything in Starter</li><li>Basic on-page SEO setup</li><li>Google Maps and reviews links</li><li>3 rounds of changes</li></ul><a class="btn" href="#contact" data-plan="Business ($499)">Start with a free preview</a></div>
   <div class="plan rev"><h3>Care plan</h3><p class="d">Hosting and updates, handled for you</p><div class="price">$29<small> / month</small></div>
-   <ul><li>Fast, secure hosting</li><li>Domain connection and SSL</li><li>Small text and photo updates</li><li>Email support</li><li>Cancel any time, keep your site</li></ul><a class="btn ghost" href="#contact">Ask about the care plan</a></div>
+   <ul><li>Fast, secure hosting</li><li>Domain connection and SSL</li><li>Small text and photo updates</li><li>Email support</li><li>Cancel any time, keep your site</li></ul><a class="btn ghost" href="#contact" data-plan="Care plan ($29/month)">Ask about the care plan</a></div>
  </div>
  <p class="pnote">Your domain is registered in your own name and paid at cost (usually about $10 to $20 a year).</p>
 </div></section>
@@ -272,10 +272,12 @@ textarea{min-height:120px;resize:vertical}
   <input id="fn" placeholder="Your name" required>
   <input id="fe" type="email" placeholder="Email" required>
   <input id="fb" placeholder="Business name and city">
+  <select id="fpl"><option>Not sure yet</option><option>Starter ($249)</option><option>Business ($499)</option><option>Care plan ($29/month)</option></select>
   <select id="ft"><option>I don't have a website yet</option><option>I want to redesign my website</option><option>Just asking a question</option></select>
   <textarea id="fm" placeholder="What does your business do? Anything you'd like on your site?"></textarea>
   <button class="btn" type="submit">Send my request</button>
-  <div class="ok" id="ok">Thanks! This form will be connected to email before launch. For now, please write to hello@craftedpage.com.</div>
+  <div class="ok" id="ok">Thanks! Your request was sent. We'll reply by email, usually within one business day.</div>
+  <div class="ok" id="err" style="background:#fef2f2;color:#991b1b">Sorry, something went wrong. Please try again in a moment.</div>
  </form>
 </div></section>
 
@@ -347,7 +349,10 @@ let hold=false;['pointerdown','touchstart','mouseenter','focusin'].forEach(ev=>c
 ['mouseleave','focusout'].forEach(ev=>car.addEventListener(ev,()=>hold=false));
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(hold||document.hidden)return;const end=car.scrollLeft+car.clientWidth>=car.scrollWidth-5;end?car.scrollTo({left:0,behavior:'smooth'}):car.scrollBy({left:step(),behavior:'smooth'})},3500);
 $('yr').textContent=new Date().getFullYear();
-$('f').addEventListener('submit',e=>{e.preventDefault();$('ok').style.display='block'});
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{$('fpl').value=a.dataset.plan}));
+$('f').addEventListener('submit',async e=>{e.preventDefault();const b=e.target.querySelector('button');$('ok').style.display=$('err').style.display='none';b.disabled=true;b.textContent='Sending...';
+ try{const r=await fetch('https://formsubmit.co/ajax/hello@domainforgehub.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'CraftedPage request: '+($('fb').value||$('fn').value),_template:'table',_captcha:'false',name:$('fn').value,email:$('fe').value,business:$('fb').value,plan:$('fpl').value,situation:$('ft').value,message:$('fm').value,_replyto:$('fe').value})});
+  if(!r.ok)throw 0;$('ok').style.display='block';e.target.reset();b.textContent='Sent ✓'}catch(_){$('err').style.display='block';b.disabled=false;b.textContent='Send my request'}});
 }
 </script>
 </body>
