@@ -49,7 +49,7 @@ h2 em{color:var(--acc)}
 .svc a:hover{padding-left:14px;background:#f2efe9}
 .svc span{color:var(--muted);font-size:13px}.svc h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1.1}.svc p{color:var(--muted);font-size:15px}
 .svc .th{height:80px;overflow:hidden;background:#e9e5de}
-@media(max-width:860px){.svc a{grid-template-columns:44px 1fr;row-gap:6px}.svc p{grid-column:2}.svc .th{display:none}}
+@media(max-width:860px){.svc a{grid-template-columns:minmax(0,1fr);row-gap:6px;padding:26px 0}.svc a:hover{padding-left:0}.svc p{grid-column:auto}.svc .th{display:none}}
 .port{columns:3 300px;column-gap:14px;margin-top:50px}.port div{break-inside:avoid;margin-bottom:14px;overflow:hidden;background:#e9e5de}
 .port img{height:auto;transition:transform 1.2s}.port div:hover img{transform:scale(1.03)}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
