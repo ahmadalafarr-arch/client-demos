@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tom's One Hour Photo & Lab | Nostalgic Studio Portraits in Koreatown, LA</title>
+<meta name="description" content="Tom's One Hour Photo & Lab in Koreatown, Los Angeles: nostalgic studio portraits with hand-painted backdrops, pet portraits, passport photos and film developing. Call (213) 389-2677.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Pacifico&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#ffd93b;--r:#d6262b;--b:#1f3f9e;--ink:#22203a;--cream:#fff8ec;--pink:#f9c9d9;--sky:#9fd3f5;--muted:#6b6780}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,248,236,.92);backdrop-filter:blur(10px);border-bottom:2px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.sign{display:inline-block;background:var(--y);border:3px solid var(--b);box-shadow:3px 3px 0 var(--ink);padding:3px 12px 1px;font-family:"Alfa Slab One",serif;line-height:.95;text-decoration:none;transform:rotate(-2deg)}
+.sign b{display:block;color:var(--r);font-weight:400;font-size:17px;letter-spacing:.04em}
+.sign span{display:block;color:var(--b);font-size:14px}
+.menu{display:flex;gap:26px;font-weight:700;font-size:15px}.menu a{text-decoration:none}.menu a:hover{color:var(--r)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--r);color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:14px 26px;border-radius:999px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.y{background:var(--y);color:var(--ink)}
+.burger{display:none;background:#fff;border:2px solid var(--ink);border-radius:12px;width:44px;height:44px;font-size:18px}
+@media(max-width:880px){.menu,.nav .btn{display:none}.burger{display:grid;place-items:center}}
+.drawer{display:none;flex-direction:column;padding:6px 22px 18px}.drawer.open{display:flex}.drawer a{padding:12px 0;text-decoration:none;border-bottom:1px solid #e9dfcc;font-weight:700}
+/* painted backdrops */
+.bd-sky{background:radial-gradient(ellipse 30% 14% at 22% 30%,#fff 60%,transparent 62%),radial-gradient(ellipse 24% 11% at 70% 22%,#fff 60%,transparent 62%),radial-gradient(ellipse 34% 13% at 60% 70%,rgba(255,255,255,.9) 60%,transparent 62%),linear-gradient(180deg,#5fb3ec,#bfe4fb)}
+.bd-rain{background:radial-gradient(circle at 50% 110%,transparent 30%,#ff6b6b 30% 36%,#ffb347 36% 42%,#ffe66d 42% 48%,#7ed957 48% 54%,#4fc3f7 54% 60%,#9b7bff 60% 66%,transparent 66%),linear-gradient(180deg,#bfe4fb,#e8f6ff)}
+.bd-heart{background:radial-gradient(circle at 20% 30%,#ff9fbf 0 6%,transparent 7%),radial-gradient(circle at 75% 25%,#ff9fbf 0 5%,transparent 6%),radial-gradient(circle at 60% 75%,#ffb3cb 0 8%,transparent 9%),radial-gradient(circle at 30% 80%,#ffc2d5 0 5%,transparent 6%),linear-gradient(160deg,#ffd5e2,#ff9fbf)}
+.bd-snow{background:radial-gradient(circle at 15% 20%,#fff 0 1.2%,transparent 1.5%),radial-gradient(circle at 45% 35%,#fff 0 1%,transparent 1.3%),radial-gradient(circle at 80% 15%,#fff 0 1.4%,transparent 1.7%),radial-gradient(circle at 65% 55%,#fff 0 1%,transparent 1.3%),radial-gradient(circle at 25% 60%,#fff 0 1.2%,transparent 1.5%),linear-gradient(180deg,#2f6ea8 0%,#9ccbe8 70%,#f1f8ff 71%)}
+.bd-star{background:radial-gradient(circle at 20% 25%,#fff 0 .8%,transparent 1%),radial-gradient(circle at 70% 30%,#fff 0 1.2%,transparent 1.5%),radial-gradient(circle at 40% 70%,#fff 0 .8%,transparent 1%),radial-gradient(circle at 85% 75%,#fff 0 1%,transparent 1.2%),radial-gradient(ellipse at 50% 40%,#6a6a72,#24242a 75%)}
+.hero{padding:60px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;margin-bottom:20px}
+h1{font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(42px,6.4vw,78px);line-height:1.02;color:var(--b)}
+h1 .s{font-family:Pacifico,cursive;color:var(--r);font-size:.82em;display:block;margin-top:6px}
+.hero p{font-size:19px;color:var(--muted);max-width:520px;margin:22px 0 28px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.rating{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:700}.rating i{font-style:normal;color:#f4a100;letter-spacing:2px}
+.frame{position:relative;justify-self:center;width:min(420px,88vw);aspect-ratio:4/5;border:14px solid #fff;outline:2px solid var(--ink);box-shadow:12px 12px 0 var(--y),12px 12px 0 2px var(--ink);transform:rotate(2deg);overflow:hidden}
+.frame img{position:absolute;inset:8% 10% 0;width:80%;height:92%;object-fit:cover;mix-blend-mode:normal}
+.frame small{position:absolute;left:0;right:0;bottom:-2px;background:#fff;text-align:center;font-family:Pacifico,cursive;font-size:20px;color:var(--r);padding:4px 0 2px}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.strip{background:var(--b);color:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;padding:14px 0}
+.strip div{display:flex;gap:40px;width:max-content;animation:m 30s linear infinite;font-family:"Alfa Slab One",serif;font-size:20px;letter-spacing:.04em}
+.strip span:nth-child(even){color:var(--y)}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:90px 0}
+.kick{font-family:Pacifico,cursive;color:var(--r);font-size:24px}
+h2{font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(32px,4.6vw,52px);line-height:1.08;color:var(--b)}
+.sub{color:var(--muted);font-size:17px;max-width:580px;margin-top:10px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.svc article{background:#fff;border:2px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);transition:transform .2s}
+.svc article:hover{transform:translate(-3px,-3px)}
+.svc .im{aspect-ratio:4/3;position:relative;overflow:hidden}
+.svc .im img{position:absolute;inset:12% 18% 0;width:64%;height:88%}
+.svc .tx{padding:20px 22px 24px}.svc h3{font-size:21px;font-weight:800}.svc p{color:var(--muted);font-size:15px;margin-top:4px}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}}
+.bds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:40px}
+.bds div{aspect-ratio:3/4;border-radius:16px;border:2px solid var(--ink);position:relative;overflow:hidden;transition:transform .25s}
+.bds div:hover{transform:translateY(-8px) rotate(-1deg)}
+.bds span{position:absolute;left:10px;bottom:10px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:800;font-size:13px}
+@media(max-width:860px){.bds{grid-template-columns:repeat(2,minmax(0,1fr))}.bds div:last-child{grid-column:span 2;aspect-ratio:16/9}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.steps>div{background:var(--y);border:2px solid var(--ink);border-radius:22px;padding:26px}
+.steps b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:34px;color:var(--r)}.steps h3{font-size:19px;font-weight:800;margin:4px 0}.steps p{font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.visit{background:var(--b);color:#fff;border-top:2px solid var(--ink)}
+.visit h2{color:var(--y)}.visit .kick{color:var(--pink)}.visit .sub{color:#d5dcf5}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.info{display:grid;gap:18px;margin-top:26px}.info small{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#aab6e6;font-weight:700}.info a,.info p{text-decoration:none;font-weight:800;font-size:20px}
+.note{margin-top:22px;background:rgba(255,255,255,.1);border:2px dashed rgba(255,255,255,.5);border-radius:16px;padding:14px 16px;font-size:15px}
+.map{height:340px;border:3px solid #fff;border-radius:22px;overflow:hidden;background:#cfd8f2}.map iframe{width:100%;height:100%;border:0}
+@media(max-width:860px){.vg{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#bbb;padding:28px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rev.in{opacity:1;transform:none}
+</style>
+</head>
+<body id="top">
+<div class="demo"><b>Design preview</b> prepared for Tom's One Hour Photo & Lab by CraftedPage · Not the official website · Sample photos</div>
+<header><div class="wrap nav">
+ <a class="sign" href="#top"><b>TOM'S</b><span>1 Hr. PHOTO</span></a>
+ <nav class="menu"><a href="#services">Services</a><a href="#backdrops">Backdrops</a><a href="#how">How it works</a><a href="#visit">Visit</a></nav>
+ <a class="btn" href="tel:+12133892677">Call to book</a>
+ <button class="burger" aria-label="Menu" onclick="dr.classList.toggle('open')">☰</button>
+</div>
+<nav class="drawer" id="dr"><a href="#services" onclick="dr.classList.remove('open')">Services</a><a href="#backdrops" onclick="dr.classList.remove('open')">Backdrops</a><a href="#how" onclick="dr.classList.remove('open')">How it works</a><a href="#visit" onclick="dr.classList.remove('open')">Visit & book</a></nav>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+  <div class="rev">
+   <div class="tag">📍 Koreatown, Los Angeles</div>
+   <h1>Nostalgic studio portraits<span class="s">just like the good old days</span></h1>
+   <p>Hand-painted backdrops, classic lighting and a little bit of glam. Bring your partner, your family or your pet, and leave with a portrait you'll want to frame.</p>
+   <div class="cta"><a class="btn" href="tel:+12133892677">Call (213) 389-2677</a><a class="btn y" href="#backdrops">See the backdrops</a></div>
+   <div class="rating"><i>★★★★☆</i>4.4 on Yelp · 216 reviews</div>
+  </div>
+  <div class="frame bd-sky rev"><img src="https://images.pexels.com/photos/2906803/pexels-photo-2906803.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Couple portrait" onerror="this.remove()"><small>Tom's ✦ Est. LA</small></div>
+ </div>
+</section>
+
+<div class="strip"><div><span>STUDIO PORTRAITS</span><span>★</span><span>PET PORTRAITS</span><span>★</span><span>PASSPORT PHOTOS</span><span>★</span><span>FILM DEVELOPING</span><span>★</span><span>PHOTO KEYCHAINS</span><span>★</span><span>STUDIO PORTRAITS</span><span>★</span><span>PET PORTRAITS</span><span>★</span><span>PASSPORT PHOTOS</span><span>★</span><span>FILM DEVELOPING</span><span>★</span><span>PHOTO KEYCHAINS</span><span>★</span></div></div>
+
+<section id="services"><div class="wrap">
+ <div class="rev"><div class="kick">What we do</div><h2>Portraits, prints & film</h2><p class="sub">A neighborhood photo studio and lab, doing it the classic way.</p></div>
+ <div class="svc">
+  <article class="rev"><div class="im bd-heart"><img loading="lazy" src="https://images.pexels.com/photos/10101166/pexels-photo-10101166.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div><div class="tx"><h3>Studio portraits</h3><p>Couples, friends and families in front of our painted backdrops.</p></div></article>
+  <article class="rev"><div class="im bd-rain"><img loading="lazy" src="https://images.pexels.com/photos/1028927/pexels-photo-1028927.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div><div class="tx"><h3>Pet portraits</h3><p>Yes, bring the dog. Pets are some of our favorite clients.</p></div></article>
+  <article class="rev"><div class="im bd-star"><img loading="lazy" src="https://images.pexels.com/photos/2744193/pexels-photo-2744193.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div><div class="tx"><h3>Glam & themed shoots</h3><p>Holidays, costumes, graduations and any idea you bring in.</p></div></article>
+  <article class="rev"><div class="im bd-sky"><img loading="lazy" src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div><div class="tx"><h3>Passport photos</h3><p>Quick, correct passport and ID photos, printed while you wait.</p></div></article>
+  <article class="rev"><div class="im bd-snow"><img loading="lazy" src="https://images.pexels.com/photos/935969/pexels-photo-935969.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div><div class="tx"><h3>Film developing</h3><p>Drop off your rolls and we'll develop and print them in our lab.</p></div></article>
+  <article class="rev"><div class="im bd-heart"><img loading="lazy" src="https://images.pexels.com/photos/5933281/pexels-photo-5933281.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div><div class="tx"><h3>Prints & keychains</h3><p>Take your portrait home as a print, a frame or a photo keychain.</p></div></article>
+ </div>
+</div></section>
+
+<section id="backdrops" style="padding-top:10px"><div class="wrap">
+ <div class="rev"><div class="kick">Pick your vibe</div><h2>Hand-painted backdrops</h2><p class="sub">From dreamy clouds to holiday snow, every backdrop is part of the Tom's look.</p></div>
+ <div class="bds">
+  <div class="bd-sky rev"><span>Clouds</span></div>
+  <div class="bd-rain rev"><span>Rainbow</span></div>
+  <div class="bd-heart rev"><span>Hearts</span></div>
+  <div class="bd-star rev"><span>Starlight</span></div>
+  <div class="bd-snow rev"><span>Winter</span></div>
+ </div>
+</div></section>
+
+<section id="how" style="padding-top:10px"><div class="wrap">
+ <div class="rev"><div class="kick">How it works</div><h2>Booking is easy</h2></div>
+ <div class="steps">
+  <div class="rev"><b>1</b><h3>Call to book</h3><p>Call (213) 389-2677 to pick a time for your studio session.</p></div>
+  <div class="rev"><b>2</b><h3>Come dressed up</h3><p>Bring your outfits, props, people and pets. We'll handle the lighting.</p></div>
+  <div class="rev"><b>3</b><h3>Take it home</h3><p>Choose your favorite shots for prints, frames or keychains.</p></div>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap vg">
+ <div class="rev">
+  <div class="kick">Come say hi</div><h2>Visit the studio</h2>
+  <p class="sub">Studio sessions are by appointment. Walk in for passport photos and film drop-off.</p>
+  <div class="info">
+   <div><small>Call to book</small><a href="tel:+12133892677">(213) 389-2677</a></div>
+   <div><small>Address</small><a href="https://www.google.com/maps/search/?api=1&query=Tom's+One+Hour+Photo+4158+Beverly+Blvd+Los+Angeles" target="_blank" rel="noopener">4158 Beverly Blvd, Los Angeles, CA 90004</a></div>
+   <div><small>Hours</small><p>10:30am – 7pm</p></div>
+  </div>
+  <div class="note">📞 Bookings are by phone only, not by Instagram DM.</div>
+  <div class="cta" style="margin-top:22px"><a class="btn y" href="https://www.instagram.com/tomsonehourphotolab/" target="_blank" rel="noopener">@tomsonehourphotolab</a></div>
+ </div>
+ <div class="map rev"><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=4158+Beverly+Blvd,+Los+Angeles,+CA+90004&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap"><span>© Tom's One Hour Photo & Lab · Koreatown, LA</span><span>Design preview by CraftedPage</span></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
