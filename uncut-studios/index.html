@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uncut Studios DTLA | Photo & Content Studio Rental in Downtown LA</title>
+<meta name="description" content="Uncut Studios DTLA is a multi-set photo and content studio in Downtown Los Angeles: illusion room, flower wall, neon cyc, velvet lounge and makeup stations. Open 24 hours. Book by the hour.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#0a0a0c;--w:#f4f2ee;--neon:#b14cff;--pink:#ff3fa4;--muted:#9b98a3;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bk);color:var(--w);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.demo{background:var(--neon);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,12,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{text-decoration:none;font-family:Syne,sans-serif;font-weight:800;font-size:24px;letter-spacing:.02em}
+.logo span{background:linear-gradient(90deg,var(--neon),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.menu{display:flex;gap:28px;font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.08em}.menu a{text-decoration:none;color:#c9c6cf}.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:14px 26px;border-radius:999px;background:linear-gradient(90deg,var(--neon),var(--pink));color:#fff;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 34px rgba(177,76,255,.4)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(255,63,164,.45)}
+.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.4);box-shadow:none}
+.burger{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:12px;width:44px;height:44px;font-size:18px}
+@media(max-width:880px){.menu,.nav .btn{display:none}.burger{display:grid;place-items:center}}
+.drawer{display:none;flex-direction:column;padding:6px 22px 18px}.drawer.open{display:flex}.drawer a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line);text-transform:uppercase;font-size:14px;letter-spacing:.08em}
+/* signature visuals */
+.spiral{background:repeating-conic-gradient(from 0deg at 50% 50%,#f4f2ee 0 10deg,#0a0a0c 10deg 20deg)}
+.check{background:conic-gradient(#f4f2ee 25%,#0a0a0c 0 50%,#f4f2ee 0 75%,#0a0a0c 0) 0 0/52px 52px}
+.flower{background:radial-gradient(circle at 15% 20%,#ff5fa2 0 3%,transparent 4%),radial-gradient(circle at 40% 12%,#c58cff 0 3%,transparent 4%),radial-gradient(circle at 70% 25%,#ff7a7a 0 4%,transparent 5%),radial-gradient(circle at 85% 50%,#e9b3ff 0 3%,transparent 4%),radial-gradient(circle at 25% 55%,#ffb3d1 0 4%,transparent 5%),radial-gradient(circle at 55% 45%,#9a6bff 0 3%,transparent 4%),radial-gradient(circle at 65% 75%,#ff5f8f 0 4%,transparent 5%),radial-gradient(circle at 20% 85%,#d3a0ff 0 3%,transparent 4%),linear-gradient(160deg,#1f4a2c,#2f6b3e 50%,#183a24)}
+.cyc{background:radial-gradient(ellipse at 50% 30%,#ff5fd8,#a62bff 45%,#3a0a66 85%)}
+.velvet{background:radial-gradient(ellipse at 30% 70%,#e0193a,#7a0b1f 60%,#2a0610),linear-gradient(#fff,#fff)}
+.glam{background:radial-gradient(circle at 10% 15%,#fff 0 3%,transparent 4%),radial-gradient(circle at 10% 40%,#fff 0 3%,transparent 4%),radial-gradient(circle at 10% 65%,#fff 0 3%,transparent 4%),radial-gradient(circle at 90% 15%,#fff 0 3%,transparent 4%),radial-gradient(circle at 90% 40%,#fff 0 3%,transparent 4%),radial-gradient(circle at 90% 65%,#fff 0 3%,transparent 4%),radial-gradient(circle at 30% 10%,#fff 0 3%,transparent 4%),radial-gradient(circle at 50% 10%,#fff 0 3%,transparent 4%),radial-gradient(circle at 70% 10%,#fff 0 3%,transparent 4%),linear-gradient(160deg,#ff9be0,#8a5cff)}
+.boho{background:radial-gradient(circle at 20% 30%,#4f8a3a 0 10%,transparent 11%),radial-gradient(circle at 80% 20%,#3f7a2e 0 12%,transparent 13%),radial-gradient(circle at 60% 80%,#5c9b44 0 9%,transparent 10%),linear-gradient(180deg,#f1e4cc,#d9c29a)}
+.hero{position:relative;min-height:calc(100vh - 100px);display:grid;align-items:center;overflow:hidden;padding:70px 0}
+.hero .vis{position:absolute;right:-300px;top:50%;width:min(760px,90vw);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;animation:spin 60s linear infinite;opacity:.95;-webkit-mask:radial-gradient(circle,#000 58%,transparent 70%);mask:radial-gradient(circle,#000 58%,transparent 70%)}
+.hero .glow{position:absolute;right:5vw;top:30%;width:420px;height:420px;border-radius:50%;background:var(--neon);filter:blur(140px);opacity:.45}
+@keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
+.hero>.wrap{width:100%}.hero .in{position:relative;z-index:1;max-width:600px}
+.tag{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);background:rgba(0,0,0,.5);padding:7px 14px;border-radius:999px;font-size:13px;margin-bottom:22px}
+.tag i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+h1{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(48px,8vw,108px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+h1 span{background:linear-gradient(90deg,var(--neon),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18.5px;color:#d0cdd6;max-width:520px;margin:24px 0 30px;text-shadow:0 2px 20px #000}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:32px;margin-top:36px;flex-wrap:wrap}.stats b{display:block;font-family:Syne,sans-serif;font-size:30px}.stats span{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+@media(max-width:880px){.hero .vis{right:-40vw;opacity:.35}}
+section{padding:96px 0}
+.kick{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--pink);margin-bottom:12px}
+h2{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(34px,5vw,64px);line-height:1;text-transform:uppercase;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:17px;max-width:560px;margin-top:14px}
+.sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:46px}
+.set{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);transition:transform .35s}
+.set:hover{transform:translateY(-6px)}
+.set::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.85))}
+.set .tx{position:absolute;left:22px;right:22px;bottom:20px;z-index:1}
+.set h3{font-family:Syne,sans-serif;font-weight:800;font-size:24px;text-transform:uppercase}.set p{font-size:14.5px;color:#ddd;margin-top:2px}
+.set.spiral{animation:none}
+@media(max-width:980px){.sets{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.sets{grid-template-columns:minmax(0,1fr)}.set{aspect-ratio:4/3}}
+.uses{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.uses span{border:1px solid var(--line);padding:12px 20px;border-radius:999px;font-weight:600;background:#121216}
+.amen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.amen>div{background:#121216;border:1px solid var(--line);border-radius:20px;padding:24px}
+.amen b{font-size:26px}.amen h3{font-size:17px;margin:10px 0 4px}.amen p{font-size:14.5px;color:var(--muted)}
+@media(max-width:900px){.amen{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.rv figure{background:var(--w);color:#111;border-radius:22px;padding:28px}
+.rv .st{color:#f5a400;letter-spacing:2px}.rv blockquote{font-size:17px;margin:12px 0 16px;font-weight:500}.rv figcaption{font-size:14px;color:#666}
+@media(max-width:900px){.rv{grid-template-columns:minmax(0,1fr)}}
+.book{display:grid;grid-template-columns:1fr 1.1fr;gap:46px;border-radius:30px;padding:56px;background:linear-gradient(135deg,#1a0f26,#2a0d2e);border:1px solid var(--line);position:relative;overflow:hidden}
+.book::before{content:"";position:absolute;right:-120px;bottom:-120px;width:340px;height:340px;border-radius:50%;opacity:.18}
+.info{display:grid;gap:18px;margin-top:26px}.info small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);font-weight:600}.info a,.info p{text-decoration:none;font-family:Syne,sans-serif;font-size:22px;font-weight:600}
+form{display:grid;gap:12px;background:var(--w);color:#111;border-radius:22px;padding:26px;position:relative}
+label{font-size:13px;font-weight:600}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid #ddd8e2;border-radius:12px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--neon)}
+textarea{min-height:84px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:880px){.book{grid-template-columns:minmax(0,1fr);padding:30px 18px}.row{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rev.in{opacity:1;transform:none}
+</style>
+</head>
+<body id="top">
+<div class="demo"><b>Design preview</b> prepared for Uncut Studios DTLA by CraftedPage · Not the official website</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#top">UNCUT <span>STUDIOS</span></a>
+ <nav class="menu"><a href="#sets">The sets</a><a href="#amenities">Amenities</a><a href="#reviews">Reviews</a><a href="#book">Book</a></nav>
+ <a class="btn" href="#book">Book the studio</a>
+ <button class="burger" aria-label="Menu" onclick="dr.classList.toggle('open')">☰</button>
+</div>
+<nav class="drawer" id="dr"><a href="#sets" onclick="dr.classList.remove('open')">The sets</a><a href="#amenities" onclick="dr.classList.remove('open')">Amenities</a><a href="#reviews" onclick="dr.classList.remove('open')">Reviews</a><a href="#book" onclick="dr.classList.remove('open')">Book the studio</a></nav>
+</header>
+
+<section class="hero">
+ <div class="glow"></div><div class="vis spiral"></div>
+ <div class="wrap"><div class="in rev">
+  <div class="tag"><i></i>Open 24 hours · Downtown LA</div>
+  <h1>One studio.<br><span>Endless sets.</span></h1>
+  <p>A multi-room photo and content studio in Downtown Los Angeles. Illusion rooms, a flower wall, neon light and a velvet lounge, all bookable by the hour.</p>
+  <div class="cta"><a class="btn" href="#book">Check availability</a><a class="btn ghost" href="#sets">Explore the sets</a></div>
+  <div class="stats"><div><b>6+</b><span>Themed sets</span></div><div><b>24/7</b><span>Access</span></div><div><b>5.0★</b><span>Google rating</span></div></div>
+ </div></div>
+</section>
+
+<section id="sets" style="padding-top:30px"><div class="wrap">
+ <div class="rev"><div class="kick">The sets</div><h2>Shoot a whole look book<br>in one booking</h2><p class="sub">Move between rooms in minutes and get a different look in every frame.</p></div>
+ <div class="sets">
+  <div class="set spiral rev"><div class="tx"><h3>Illusion Room</h3><p>Black & white spiral walls with a checkerboard floor.</p></div></div>
+  <div class="set flower rev"><div class="tx"><h3>Flower Wall</h3><p>Floor-to-ceiling florals with crystal chandeliers.</p></div></div>
+  <div class="set cyc rev"><div class="tx"><h3>Neon Cyc</h3><p>Seamless room with pink and purple color lighting.</p></div></div>
+  <div class="set velvet rev"><div class="tx"><h3>Velvet Lounge</h3><p>Red velvet sofas and big windows over Downtown LA.</p></div></div>
+  <div class="set glam rev"><div class="tx"><h3>Glam Station</h3><p>Hollywood mirrors and makeup chairs for hair & makeup.</p></div></div>
+  <div class="set check rev"><div class="tx"><h3>Checkerboard Hall</h3><p>Striped walls, drapes and a long checkered corridor.</p></div></div>
+ </div>
+ <div class="uses rev"><span>📸 Photoshoots</span><span>🎬 Music videos</span><span>📱 Content creation</span><span>👗 Fashion & brand shoots</span><span>🎉 Private parties</span><span>💄 Beauty shoots</span></div>
+</div></section>
+
+<section id="amenities" style="padding-top:10px"><div class="wrap">
+ <div class="rev"><div class="kick">Amenities</div><h2>Everything ready<br>when you arrive</h2></div>
+ <div class="amen">
+  <div class="rev"><b>💡</b><h3>Color lighting</h3><p>Built-in LED and neon lighting in the themed rooms.</p></div>
+  <div class="rev"><b>🪞</b><h3>Makeup stations</h3><p>Lit mirrors and chairs for hair, makeup and wardrobe.</p></div>
+  <div class="rev"><b>🪟</b><h3>Natural light</h3><p>Large windows with views of the Historic Core.</p></div>
+  <div class="rev"><b>🕒</b><h3>Open 24/7</h3><p>Early call times and late-night shoots welcome.</p></div>
+ </div>
+</div></section>
+
+<section id="reviews" style="padding-top:10px"><div class="wrap">
+ <div class="rev"><div class="kick">Reviews</div><h2>Rated 5.0 on Google</h2></div>
+ <div class="rv">
+  <figure class="rev"><div class="st">★★★★★</div><blockquote>"Stunning. Multiple areas to shoot and the host was super quick to respond."</blockquote><figcaption>Jessica · Google review</figcaption></figure>
+  <figure class="rev"><div class="st">★★★★★</div><blockquote>"The space is amazing. So many great rooms to shoot in."</blockquote><figcaption>Mia Ho · Google review</figcaption></figure>
+  <figure class="rev"><div class="st">★★★★★</div><blockquote>"This place is amazing! A real find."</blockquote><figcaption>John Cardiff · Google review</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="book" style="padding-top:10px"><div class="wrap">
+ <div class="book rev">
+  <div>
+   <div class="kick">Book the studio</div><h2>Lock in your date</h2>
+   <p class="sub">Send your shoot details and get a quick reply with availability and hourly rates.</p>
+   <div class="info">
+    <div><small>Call or text</small><a href="tel:+12158371729">(215) 837-1729</a></div>
+    <div><small>Location</small><a href="https://www.google.com/maps/search/?api=1&query=Uncut+Studios+DTLA+560+S+Main+St+Los+Angeles" target="_blank" rel="noopener">560 S Main St, Los Angeles, CA 90013</a></div>
+    <div><small>Hours</small><p>Open 24 hours</p></div>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();var f=this,b='Hi Uncut Studios, this is '+f.n.value+'. I would like to book the studio for a '+f.t.value+' on '+(f.d.value||'(date)')+', '+(f.h.value||'?')+' hours. '+f.m.value;location.href='sms:+12158371729?&body='+encodeURIComponent(b);">
+   <div><label for="n">Your name</label><input id="n" name="n" required></div>
+   <div class="row"><div><label for="t">Type of shoot</label><select id="t" name="t"><option>photoshoot</option><option>music video</option><option>content shoot</option><option>brand / fashion shoot</option><option>private event</option></select></div><div><label for="d">Date</label><input id="d" name="d" type="date"></div></div>
+   <div class="row"><div><label for="h">Hours needed</label><input id="h" name="h" type="number" min="1" placeholder="3"></div><div><label for="p">People on set</label><input id="p" name="p" type="number" min="1" placeholder="5"></div></div>
+   <div><label for="m">Which sets?</label><textarea id="m" name="m" placeholder="Illusion room, flower wall, neon cyc…"></textarea></div>
+   <button class="btn" type="submit">Request to book</button>
+  </form>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span>© Uncut Studios DTLA · Los Angeles</span><span>Design preview by CraftedPage</span></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
