@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photos By NYC | Times Square & New York City Photographer</title>
+<meta name="description" content="Private photo sessions in Times Square and across New York City for couples, travelers, families, proposals and birthdays. Photos delivered the same day. Rated 5.0 on Google.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#0b0b0f;--red:#d0102a;--red2:#ff2a45;--w:#f6f4f1;--muted:#a19ea8;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:clip;font-family:Inter,system-ui,sans-serif;background:var(--bk);color:var(--w);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.demo{background:var(--red);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(11,11,15,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{text-decoration:none;font-family:"Playfair Display",serif;line-height:.85}
+.logo small{display:block;font-size:13px;font-weight:700;color:#ddd}
+.logo b{display:block;font-size:30px;font-weight:900;color:var(--red2);letter-spacing:.01em}
+.menu{display:flex;gap:28px;font-weight:500;font-size:15px}.menu a{text-decoration:none;color:#d6d3dc}.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:14px 26px;border-radius:999px;background:var(--red);color:#fff;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s;box-shadow:0 10px 30px rgba(208,16,42,.4)}
+.btn:hover{transform:translateY(-2px);background:var(--red2)}
+.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.45);box-shadow:none}
+.burger{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:12px;width:44px;height:44px;font-size:18px}
+@media(max-width:880px){.menu,.nav .btn{display:none}.burger{display:grid;place-items:center}}
+.drawer{display:none;flex-direction:column;padding:6px 22px 18px}.drawer.open{display:flex}.drawer a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line);font-weight:500}
+.hero{position:relative;overflow:hidden;padding:80px 0 90px;background:
+ radial-gradient(circle at 8% 20%,rgba(255,42,69,.55) 0 3%,transparent 9%),radial-gradient(circle at 18% 70%,rgba(0,190,255,.45) 0 2%,transparent 8%),radial-gradient(circle at 30% 35%,rgba(255,200,0,.35) 0 2%,transparent 7%),radial-gradient(circle at 88% 18%,rgba(180,80,255,.5) 0 3%,transparent 10%),radial-gradient(circle at 78% 80%,rgba(255,60,160,.45) 0 3%,transparent 9%),radial-gradient(circle at 60% 10%,rgba(0,255,190,.3) 0 2%,transparent 7%),radial-gradient(ellipse at 50% 120%,#2a0d18,transparent 60%),#0b0b0f}
+.hero::before{content:"";position:absolute;inset:0;backdrop-filter:blur(2px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.rating{display:inline-flex;gap:10px;align-items:center;background:rgba(0,0,0,.55);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;margin-bottom:22px}
+.rating i{font-style:normal;color:#ffc531;letter-spacing:1px}
+h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(42px,6.4vw,82px);line-height:1.02}
+h1 span{color:var(--red2)}
+.hero p{font-size:18.5px;color:#dbd8e0;max-width:520px;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .pics{position:relative;height:500px}
+.hero .pics div{position:absolute;border-radius:22px;overflow:hidden;border:4px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.6);background:linear-gradient(135deg,#3a0d1a,#1b1b3a)}
+.p1{left:0;top:0;width:62%;height:78%;transform:rotate(-4deg)}.p2{right:0;bottom:0;width:52%;height:58%;transform:rotate(5deg)}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .pics{height:380px}}
+section{padding:96px 0}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red2);margin-bottom:12px}
+h2{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(32px,4.6vw,54px);line-height:1.08}
+.sub{color:var(--muted);font-size:17px;max-width:580px;margin-top:12px}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:46px}
+.pk article{background:#141419;border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.pk article:hover{transform:translateY(-6px);border-color:rgba(255,42,69,.6)}
+.pk article.hot{background:linear-gradient(160deg,#2a0b14,#141419 60%);border-color:rgba(255,42,69,.5)}
+.pk .tg{align-self:flex-start;font-size:12px;font-weight:700;background:var(--red);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.pk h3{font-size:21px;font-weight:700;letter-spacing:.02em;text-transform:uppercase}
+.pk .pr{font-family:"Playfair Display",serif;font-size:40px;font-weight:900;margin:10px 0 2px}.pk .pr small{font-family:Inter,sans-serif;font-size:15px;color:var(--muted);font-weight:500}
+.pk p{color:var(--muted);font-size:15px;margin:8px 0 18px}
+.pk ul{list-style:none;display:grid;gap:8px;margin-bottom:22px;font-size:15px}.pk li::before{content:"✓ ";color:var(--red2);font-weight:700}
+.pk .btn{margin-top:auto}
+@media(max-width:980px){.pk{grid-template-columns:minmax(0,1fr)}}
+.for{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}.for span{background:#141419;border:1px solid var(--line);padding:12px 20px;border-radius:999px;font-weight:600}
+.light{background:var(--w);color:#111}.light .sub{color:#5f5b66}
+.inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.inc>div{background:#fff;border:1px solid #e7e3dd;border-radius:22px;padding:26px}
+.inc b{font-size:28px}.inc h3{font-size:18px;margin:10px 0 4px}.inc p{color:#6a6670;font-size:15px}
+@media(max-width:900px){.inc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.inc{grid-template-columns:minmax(0,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:12px;margin-top:40px}
+.gal div{border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#3a0d1a,#1b1b3a)}.gal .t{grid-row:span 2}.gal .w{grid-column:span 2}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px}}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.rv figure{background:#141419;border:1px solid var(--line);border-radius:22px;padding:26px}
+.rv .st{color:#ffc531;letter-spacing:2px}.rv blockquote{font-size:17px;margin:10px 0 14px}.rv figcaption{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.rv{grid-template-columns:minmax(0,1fr)}}
+.book{display:grid;grid-template-columns:1fr 1.1fr;gap:46px;background:linear-gradient(135deg,#2a0b14,#141419);border:1px solid var(--line);border-radius:30px;padding:56px}
+.info{display:grid;gap:18px;margin-top:26px}.info small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--red2);font-weight:700}.info a,.info p{text-decoration:none;font-family:"Playfair Display",serif;font-size:24px;font-weight:700}
+form{display:grid;gap:12px;background:var(--w);color:#111;border-radius:22px;padding:26px}
+label{font-size:13px;font-weight:600}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid #ddd8e0;border-radius:12px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
+textarea{min-height:84px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:880px){.book{grid-template-columns:minmax(0,1fr);padding:30px 18px}.row{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){h1{font-size:11vw}h2{font-size:8.4vw}.pk .pr{font-size:34px}}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rev.in{opacity:1;transform:none}
+</style>
+</head>
+<body id="top">
+<div class="demo"><b>Design preview</b> prepared for Photos By NYC by CraftedPage · Not the official website · Sample photos</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><small>Photos By</small><b>NYC</b></a>
+ <nav class="menu"><a href="#packages">Packages</a><a href="#included">What's included</a><a href="#reviews">Reviews</a><a href="#book">Book</a></nav>
+ <a class="btn" href="#packages">Book a shoot</a>
+ <button class="burger" aria-label="Menu" onclick="dr.classList.toggle('open')">☰</button>
+</div>
+<nav class="drawer" id="dr"><a href="#packages" onclick="dr.classList.remove('open')">Packages</a><a href="#included" onclick="dr.classList.remove('open')">What's included</a><a href="#reviews" onclick="dr.classList.remove('open')">Reviews</a><a href="#book" onclick="dr.classList.remove('open')">Book a shoot</a></nav>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+  <div class="rev">
+   <div class="rating"><i>★★★★★</i>5.0 on Google · 31 reviews</div>
+   <h1>Your New York moment, <span>captured.</span></h1>
+   <p>Private photo sessions in Times Square and across New York City. No experience needed: your photographer guides you the whole time, and you get your photos the same day.</p>
+   <div class="cta"><a class="btn" href="#packages">See packages</a><a class="btn ghost" href="sms:+13476506880">Text (347) 650-6880</a></div>
+  </div>
+  <div class="pics rev">
+   <div class="p1"><img src="https://images.pexels.com/photos/10101166/pexels-photo-10101166.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Couple photo session" onerror="this.remove()"></div>
+   <div class="p2"><img src="https://images.pexels.com/photos/2744193/pexels-photo-2744193.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Portrait session" onerror="this.remove()"></div>
+  </div>
+ </div>
+</section>
+
+<section id="packages" style="padding-top:60px"><div class="wrap">
+ <div class="rev"><div class="kick">Packages</div><h2>Pick your shoot</h2><p class="sub">Every package is a private session with all your photos included.</p></div>
+ <div class="pk">
+  <article class="rev hot"><span class="tg">Most popular</span><h3>Times Square Shoot</h3><div class="pr">$100 <small>/ 30 min</small></div><p>The lights, the energy, the billboards. Also available as a 1-hour session for $175.</p><ul><li>Private session in Times Square</li><li>All photos from the session</li><li>Same-day delivery</li></ul><a class="btn" href="#book">Book Times Square</a></article>
+  <article class="rev"><h3>Mini Photo Shoot</h3><div class="pr">$150 <small>/ 25 min</small></div><p>A quick, fun private session at a Manhattan location of your choice.</p><ul><li>Private Manhattan session</li><li>All photos from the session</li><li>Perfect for a short visit</li></ul><a class="btn ghost" href="#book">Book a mini shoot</a></article>
+  <article class="rev"><h3>Deluxe Photo Shoot</h3><div class="pr">1 hr <small>/ any NYC location</small></div><p>Brooklyn Bridge, Central Park, DUMBO or anywhere you dream of. Price depends on location.</p><ul><li>One-hour private session</li><li>Any location in NYC</li><li>All photos from the session</li></ul><a class="btn ghost" href="#book">Ask for a quote</a></article>
+ </div>
+ <div class="for rev"><span>💑 Couples</span><span>🧳 Solo travelers</span><span>👨‍👩‍👧 Families</span><span>🥂 Honeymoons</span><span>🎂 Birthdays</span><span>💍 Proposals</span><span>🎓 Graduations</span></div>
+</div></section>
+
+<section class="light" id="included"><div class="wrap">
+ <div class="rev"><div class="kick">What's included</div><h2>Easy from start to finish</h2></div>
+ <div class="inc">
+  <div class="rev"><b>📍</b><h3>We meet you there</h3><p>Your photographer meets you at a set location in the city.</p></div>
+  <div class="rev"><b>🙌</b><h3>No experience needed</h3><p>We guide every pose, so you can relax and enjoy the moment.</p></div>
+  <div class="rev"><b>📸</b><h3>Every photo is yours</h3><p>You get all the photos taken during your session.</p></div>
+  <div class="rev"><b>⚡</b><h3>Same-day delivery</h3><p>Instantly by AirDrop, or a download link within 24 hours.</p></div>
+ </div>
+</div></section>
+
+<section style="padding-bottom:20px"><div class="wrap">
+ <div class="rev"><div class="kick">Recent shoots</div><h2>Only in New York</h2></div>
+ <div class="gal">
+  <div class="t rev"><img loading="lazy" src="https://images.pexels.com/photos/1028927/pexels-photo-1028927.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" onerror="this.remove()"></div>
+  <div class="w rev"><img loading="lazy" src="https://images.pexels.com/photos/2906803/pexels-photo-2906803.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" onerror="this.remove()"></div>
+  <div class="t rev"><img loading="lazy" src="https://images.pexels.com/photos/935969/pexels-photo-935969.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" onerror="this.remove()"></div>
+  <div class="rev"><img loading="lazy" src="https://images.pexels.com/photos/5933281/pexels-photo-5933281.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div>
+  <div class="rev"><img loading="lazy" src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"></div>
+ </div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+ <div class="rev"><div class="kick">Reviews</div><h2>5.0 stars from 31 Google reviews</h2></div>
+ <div class="rv">
+  <figure class="rev"><div class="st">★★★★★</div><blockquote>"Amazing photographer, took his time to make sure my pictures were perfect!!!"</blockquote><figcaption>Chris Figaro · Google review</figcaption></figure>
+  <figure class="rev"><div class="st">★★★★★</div><blockquote>"Amazing photos! We loved them so much. And Brian was so sweet! Couldn't recommend enough."</blockquote><figcaption>Lottie Hills · Google review</figcaption></figure>
+  <figure class="rev"><div class="st">★★★★★</div><blockquote>"Friendly approach, amazing pictures from Brian!"</blockquote><figcaption>Kenny Co · Google review</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="book" style="padding-top:10px"><div class="wrap">
+ <div class="book rev">
+  <div>
+   <div class="kick">Book a shoot</div><h2>Let's plan your New York photos</h2>
+   <p class="sub">Send your date and package, and get a quick reply to confirm your time.</p>
+   <div class="info">
+    <div><small>Call or text</small><a href="tel:+13476506880">(347) 650-6880</a></div>
+    <div><small>Meeting point</small><p>Times Square, New York</p></div>
+    <div><small>Instagram</small><a href="https://www.instagram.com/photosby.nyc/" target="_blank" rel="noopener">@photosby.nyc</a></div>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();var f=this,b='Hi Photos By NYC, this is '+f.n.value+'. I would like the '+f.t.value+' on '+(f.d.value||'(date)')+(f.h.value?' around '+f.h.value:'')+' for '+(f.p.value||'?')+' people. '+f.m.value;location.href='sms:+13476506880?&body='+encodeURIComponent(b);">
+   <div><label for="n">Your name</label><input id="n" name="n" required></div>
+   <div class="row"><div><label for="t">Package</label><select id="t" name="t"><option>Times Square Shoot (30 min)</option><option>Times Square Shoot (1 hour)</option><option>Mini Photo Shoot</option><option>Deluxe Photo Shoot</option></select></div><div><label for="d">Date</label><input id="d" name="d" type="date"></div></div>
+   <div class="row"><div><label for="h">Preferred time</label><input id="h" name="h" type="time"></div><div><label for="p">People</label><input id="p" name="p" type="number" min="1" placeholder="2"></div></div>
+   <div><label for="m">Occasion</label><textarea id="m" name="m" placeholder="Proposal, honeymoon, birthday…"></textarea></div>
+   <button class="btn" type="submit">Send request</button>
+  </form>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span>© Photos By NYC · New York City</span><span>Design preview by CraftedPage</span></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
