@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ash Rathod Clicks | Free Street Portraits for Strangers · Bengaluru</title>
+<meta name="description" content="Let them smile. Free street portraits for strangers, printed on the spot in Bengaluru. Brand partnerships, portrait sessions and street photography workshops.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6f0;--ink:#1d1b19;--mu:#6b645c;--gold:#f0a51e;--gold2:#d88c0c;--warm:#fff1db;--card:#fff;--line:#e9e1d5;--dark:#1d1b19}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:clip;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+a{color:inherit}
+.hand{font-family:Caveat,cursive;font-weight:600}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.demo{background:var(--dark);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,240,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{font-style:normal;width:40px;height:40px;border-radius:12px;background:var(--dark);color:var(--gold);display:grid;place-items:center;font-size:18px}
+.logo b{font-family:Manrope;font-weight:700;font-size:19px;display:block;line-height:1.1}
+.logo small{display:block;color:var(--mu);font-size:12px;line-height:1.2}
+.menu{display:flex;gap:26px;font-weight:500;font-size:15px}.menu a{text-decoration:none;color:#3f3a35}.menu a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 24px;border-radius:999px;background:var(--gold);color:#1d1406;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#f6b53c}
+.btn.dark{background:var(--dark);color:#fff}.btn.dark:hover{background:#34302c}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.sm{padding:10px 18px;font-size:14px}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;font-size:18px}
+@media(max-width:900px){.menu,.nav .btn{display:none}.burger{display:grid;place-items:center}}
+.drawer{display:none;flex-direction:column;padding:4px 22px 16px}.drawer.open{display:flex}.drawer a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+
+/* hero */
+.hero{padding:64px 0 80px;background:radial-gradient(ellipse 55% 60% at 85% 30%,rgba(240,165,30,.16),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:14px;font-weight:500;margin-bottom:20px}
+.tag i{font-style:normal;color:#e0453a}
+h1{font-family:Manrope,sans-serif;font-weight:700;font-size:clamp(34px,4.8vw,58px);line-height:1.1;letter-spacing:-.02em}
+h1 span{color:var(--gold2)}
+.hero p.lead{font-size:18px;color:#4a443e;max-width:510px;margin:18px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:30px;margin-top:36px;flex-wrap:wrap}
+.stats b{display:block;font-family:Manrope;font-weight:700;font-size:28px;line-height:1.1}
+.stats small{color:var(--mu);font-size:13.5px}
+.prints{position:relative;height:500px}
+.pr{position:absolute;background:#fff;padding:12px 12px 46px;border-radius:4px;box-shadow:0 26px 50px rgba(29,27,25,.2)}
+.pr .ph{width:100%;height:100%;overflow:hidden;background:linear-gradient(160deg,#e9c9a0,#9a6b45 70%,#4a3324)}
+.pr span{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-size:24px;color:#4a443e}
+.a1{left:2%;top:6%;width:54%;height:76%;transform:rotate(-6deg);z-index:2}
+.a2{right:2%;top:2%;width:46%;height:62%;transform:rotate(5deg)}
+.a2 .ph{background:linear-gradient(160deg,#c9d8e8,#5d7891 70%,#2b3a4a)}
+.chip{position:absolute;z-index:3;right:6%;bottom:6%;background:var(--dark);color:#fff;border-radius:16px;padding:12px 16px;font-family:Manrope;font-weight:700;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.chip small{display:block;font-family:Inter;font-weight:500;font-size:12px;color:var(--gold)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.prints{height:400px;max-width:420px;width:100%;margin:0 auto}.hero{padding:44px 0 56px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats b{font-size:22px}.stats small{font-size:12px}}
+
+section{padding:84px 0}
+.eyebrow{color:var(--gold2);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+h2{font-family:Manrope,sans-serif;font-weight:700;font-size:clamp(27px,3.4vw,40px);line-height:1.15;letter-spacing:-.015em}
+h2 span{color:var(--gold2)}
+.sub{color:var(--mu);font-size:17px;max-width:600px;margin-top:12px}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.st{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.st .n{width:40px;height:40px;border-radius:50%;background:var(--warm);color:var(--gold2);display:grid;place-items:center;font-family:Manrope;font-weight:700;margin-bottom:14px}
+.st h3{font-family:Manrope;font-weight:700;font-size:18px;margin-bottom:6px}
+.st p{color:var(--mu);font-size:14.5px}
+@media(max-width:900px){.how{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.how{grid-template-columns:1fr}}
+
+/* stories */
+.stories{background:var(--dark);color:#fff}
+.stories .sub{color:#b9b1a7}
+.stories h2 span{color:var(--gold)}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.r{position:relative;aspect-ratio:9/14;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#5a4a3a,#1f1a16)}
+.r:nth-child(2n){background:linear-gradient(160deg,#3a4a5a,#16191f)}
+.r:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.78))}
+.r img{position:absolute;inset:0}
+.r .c{position:absolute;left:14px;right:14px;bottom:12px;z-index:2}
+.r .c b{display:block;font-family:Manrope;font-weight:700;font-size:22px;line-height:1.1}
+.r .c small{font-size:13px;color:#e8e1d8}
+.r .pl{position:absolute;z-index:2;top:12px;right:12px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);color:#111;display:grid;place-items:center;font-size:12px}
+.r.top{outline:3px solid var(--gold);outline-offset:-3px}
+.r.top .tg{position:absolute;z-index:2;top:12px;left:12px;background:var(--gold);color:#1d1406;font-size:12px;font-weight:600;border-radius:999px;padding:4px 10px}
+.yt{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:30px;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px 22px;background:rgba(255,255,255,.04)}
+.yt b{font-family:Manrope;font-size:18px}
+.yt p{color:#b9b1a7;font-size:14.5px}
+@media(max-width:900px){.reels{grid-template-columns:1fr 1fr}}
+
+/* brands */
+.kit{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.k{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.k b{display:block;font-family:Manrope;font-weight:700;font-size:28px;color:var(--gold2)}
+.k small{color:var(--mu);font-size:14px}
+.fits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.fit{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.fit .e{font-size:26px}
+.fit h4{font-family:Manrope;font-weight:700;font-size:17px;margin:8px 0 6px}
+.fit p{color:var(--mu);font-size:14px}
+.bcta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+@media(max-width:900px){.kit,.fits{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fits{grid-template-columns:1fr}}
+
+/* book */
+.book{background:var(--warm)}
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.p{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.p .im{height:200px;background:linear-gradient(160deg,#e9c9a0,#9a6b45)}
+.p:nth-child(2) .im{background:linear-gradient(160deg,#f3c6c6,#a5525a)}
+.p:nth-child(3) .im{background:linear-gradient(160deg,#c9d8e8,#5d7891)}
+.p .bd{padding:22px;flex:1;display:flex;flex-direction:column}
+.p h3{font-family:Manrope;font-weight:700;font-size:20px}
+.p p{color:var(--mu);font-size:14.5px;margin:6px 0 14px}
+.p ul{list-style:none;margin-bottom:18px;font-size:14.5px}
+.p li{padding:6px 0;border-top:1px solid var(--line)}
+.p li:before{content:"✓ ";color:var(--gold2);font-weight:700}
+.p .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:900px){.pk{grid-template-columns:1fr}}
+
+/* workshop */
+.ws{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.wsimg{aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,#5a4a3a,#1f1a16)}
+.ws ul{list-style:none;margin:20px 0 24px}
+.ws li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.ws li:before{content:"→ ";color:var(--gold2)}
+.wl{display:flex;gap:10px;max-width:460px}
+.wl input{margin:0;border-radius:999px}
+.wl .btn{white-space:nowrap}
+@media(max-width:900px){.ws{grid-template-columns:1fr}.wl{flex-direction:column}}
+
+/* contact */
+.contact{background:var(--dark);color:#fff}
+.contact h2 span{color:var(--gold)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.cl{display:grid;gap:12px;margin-top:24px}
+.cl a{display:flex;gap:14px;align-items:center;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px}
+.cl i{font-style:normal;width:38px;height:38px;border-radius:12px;background:var(--gold);color:#1d1406;display:grid;place-items:center;font-weight:700;flex:none;font-size:14px}
+.cl small{display:block;color:#b9b1a7;font-size:12.5px}
+.cl b{font-weight:600;word-break:break-all}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:26px}
+form h3{font-family:Manrope;font-weight:700;font-size:21px;margin-bottom:16px}
+label{display:block;font-size:13px;color:var(--mu);margin-bottom:6px;font-weight:500}
+input,select,textarea{width:100%;background:#fff;border:1px solid #d9d0c2;border-radius:12px;padding:12px 13px;color:var(--ink);font-family:inherit;font-size:15px;margin-bottom:14px}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%}
+.ok{display:none;color:var(--gold2);font-size:14px;margin-top:12px;font-weight:600}
+@media(max-width:900px){.cg,.two{grid-template-columns:1fr}}
+footer{padding:34px 0;color:var(--mu);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="demo">Design preview for Ash Rathod Clicks by CraftedPage · Not the official website · Sample photos</div>
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><i>📷</i><span><b>Ash Rathod</b><small>Let them smile</small></span></a>
+    <nav class="menu"><a href="#stories">Stories</a><a href="#brands">Brands</a><a href="#book">Book</a><a href="#workshops">Workshops</a><a href="#contact">Contact</a></nav>
+    <a class="btn sm dark" href="#brands">Work with me</a>
+    <button class="burger" onclick="document.querySelector('.drawer').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="drawer"><a href="#stories">Stories</a><a href="#brands">Brands</a><a href="#book">Book a session</a><a href="#workshops">Workshops</a><a href="#contact">Contact</a></div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="tag"><i>📍</i>Bengaluru · Free street portraits for strangers</div>
+      <h1>Printing smiles, <span>one stranger at a time.</span></h1>
+      <p class="lead">I stop strangers on the street, take their portrait and hand it to them printed on the spot. A small gift, and a moment of kindness that millions of people have watched.</p>
+      <div class="cta"><a class="btn" href="#stories">Watch the stories</a><a class="btn dark" href="#brands">Work with me</a></div>
+      <div class="stats">
+        <div><b>185K</b><small>Instagram followers</small></div>
+        <div><b>59.9M</b><small>views on one reel</small></div>
+        <div><b>5 reels</b><small>above 7 million views</small></div>
+      </div>
+    </div>
+    <div class="prints">
+      <div class="pr a1"><div class="ph"><img src="https://images.pexels.com/photos/1391786/pexels-photo-1391786.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><span class="hand">for you ♡</span></div>
+      <div class="pr a2"><div class="ph"><img src="https://images.pexels.com/photos/7383646/pexels-photo-7383646.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><span class="hand">keep smiling</span></div>
+      <div class="chip">Printed on the spot<small>a free gift for every stranger</small></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2>Four steps to <span>a smile</span></h2>
+    <div class="how">
+      <div class="st"><div class="n">1</div><h3>Spot a stranger</h3><p>Someone walking by on the streets of Bengaluru, Goa and beyond.</p></div>
+      <div class="st"><div class="n">2</div><h3>Take the portrait</h3><p>A quick, natural street portrait in good light.</p></div>
+      <div class="st"><div class="n">3</div><h3>Print it there</h3><p>The photo is printed right away, on the street.</p></div>
+      <div class="st"><div class="n">4</div><h3>Give it away</h3><p>A free gift, and a reaction worth sharing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="stories" class="stories">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--gold)">Stories</div>
+    <h2>Moments people <span>can't stop watching</span></h2>
+    <p class="sub">Real reactions from real people. These reels have been watched more than 120 million times combined.</p>
+    <div class="reels">
+      <div class="r top"><span class="tg">Most viewed</span><span class="pl">▶</span><div class="c"><b>59.9M</b><small>views</small></div></div>
+      <div class="r"><span class="pl">▶</span><div class="c"><b>28.8M</b><small>views</small></div></div>
+      <div class="r"><img src="https://images.pexels.com/photos/8158705/pexels-photo-8158705.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><span class="pl">▶</span><div class="c"><b>13.8M</b><small>views</small></div></div>
+      <div class="r"><img src="https://images.pexels.com/photos/8158356/pexels-photo-8158356.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><span class="pl">▶</span><div class="c"><b>8.9M</b><small>views</small></div></div>
+      <div class="r"><span class="pl">▶</span><div class="c"><b>7.7M</b><small>views · A surprise for our hero</small></div></div>
+      <div class="r"><span class="pl">▶</span><div class="c"><b>3.6M</b><small>views</small></div></div>
+      <div class="r"><img src="https://images.pexels.com/photos/8158880/pexels-photo-8158880.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><span class="pl">▶</span><div class="c"><b>1.8M</b><small>views</small></div></div>
+      <div class="r"><span class="pl">▶</span><div class="c"><b>824K</b><small>views · She said yes</small></div></div>
+    </div>
+    <div class="yt"><div><b>Watch the full stories on YouTube</b><p>Longer videos, behind the scenes and more reactions.</p></div><a class="btn" href="https://www.youtube.com/@ash.rathodclicks" target="_blank" rel="noopener">Open YouTube</a></div>
+  </div>
+</section>
+
+<section id="brands">
+  <div class="wrap">
+    <div class="eyebrow">For brands</div>
+    <h2>Stories that brands <span>want to be part of</span></h2>
+    <p class="sub">Positive, family-friendly content with real emotion, filmed on the streets of India and watched around the world.</p>
+    <div class="kit">
+      <div class="k"><b>185K</b><small>followers · verified</small></div>
+      <div class="k"><b>59.9M</b><small>views on top reel</small></div>
+      <div class="k"><b>120M+</b><small>views on top 8 reels</small></div>
+      <div class="k"><b>IN</b><small>Bengaluru, Goa & more</small></div>
+    </div>
+    <div class="fits">
+      <div class="fit"><div class="e">📷</div><h4>Cameras & lenses</h4><p>Every reel shows the camera in action, from first shot to final portrait.</p></div>
+      <div class="fit"><div class="e">🖨️</div><h4>Photo printers</h4><p>The print is the hero of every story. A natural fit for instant printers.</p></div>
+      <div class="fit"><div class="e">👗</div><h4>Fashion & lifestyle</h4><p>Street style portraits in the city's favourite spots.</p></div>
+      <div class="fit"><div class="e">☕</div><h4>Cafés & places</h4><p>Locations become part of the story, seen by millions.</p></div>
+    </div>
+    <div class="bcta"><a class="btn dark" href="#contact">Send a brand inquiry</a><a class="btn ghost" href="#contact">Request the media kit</a></div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div class="eyebrow">Book a session</div>
+    <h2>Want your own <span>street portrait?</span></h2>
+    <p class="sub">The same natural style you see in the reels, planned just for you. Send a request for dates and rates.</p>
+    <div class="pk">
+      <div class="p"><div class="im"><img src="https://images.pexels.com/photos/8158881/pexels-photo-8158881.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><h3>Street portrait session</h3><p>A relaxed walk through the city with portraits at the best spots.</p><ul><li>Bengaluru locations</li><li>Edited photos</li><li>One printed portrait to keep</li></ul><a class="btn sm" href="#contact">Request a session</a></div></div>
+      <div class="p"><div class="im"><img src="https://images.pexels.com/photos/8920033/pexels-photo-8920033.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><h3>Couples & proposals</h3><p>Capture the "yes" moment, just like the reels people love.</p><ul><li>Planned surprise moments</li><li>Photo and short video</li><li>Printed keepsake</li></ul><a class="btn sm" href="#contact">Plan a surprise</a></div></div>
+      <div class="p"><div class="im"><img src="https://images.pexels.com/photos/935969/pexels-photo-935969.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><h3>Events & brand activations</h3><p>Live portraits printed on the spot for your guests.</p><ul><li>Corporate & college events</li><li>Café and store launches</li><li>Instant prints for guests</li></ul><a class="btn sm" href="#contact">Ask about events</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="workshops">
+  <div class="wrap ws">
+    <div class="wsimg"><img src="https://images.pexels.com/photos/2744193/pexels-photo-2744193.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" onerror="this.remove()"></div>
+    <div>
+      <div class="eyebrow">Workshops</div>
+      <h2>Learn street portraits <span>with me</span></h2>
+      <p class="sub">A hands-on photo walk for anyone who wants to take better portraits of real people.</p>
+      <ul><li>How to approach strangers with confidence</li><li>Camera settings for natural street portraits</li><li>Light, background and the perfect moment</li><li>Turning photos into stories people share</li></ul>
+      <form class="wl" style="padding:0;background:none" onsubmit="event.preventDefault();this.querySelector('button').textContent='You\'re on the list ✓'"><input type="email" required placeholder="Your email"><button class="btn" type="submit">Join the waitlist</button></form>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap cg">
+    <div>
+      <div class="eyebrow" style="color:var(--gold)">Contact</div>
+      <h2>Let's make <span>someone smile</span></h2>
+      <p style="color:#d8d0c6;margin-top:12px;font-size:17px">Brand partnerships, sessions, events or workshops.</p>
+      <div class="cl">
+        <a href="mailto:akashrathod6945@gmail.com"><i>@</i><span><small>Email</small><b>akashrathod6945@gmail.com</b></span></a>
+        <a href="https://instagram.com/ashrathod_.clicks" target="_blank" rel="noopener"><i>IG</i><span><small>Instagram</small><b>@ashrathod_.clicks</b></span></a>
+        <a href="https://www.youtube.com/@ash.rathodclicks" target="_blank" rel="noopener"><i>▶</i><span><small>YouTube</small><b>@ash.rathodclicks</b></span></a>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+      <h3>Send a message</h3>
+      <div class="two"><div><label>Name</label><input required></div><div><label>Email</label><input type="email" required></div></div>
+      <label>Topic</label><select><option>Brand partnership</option><option>Portrait session</option><option>Couple / proposal</option><option>Event</option><option>Workshop</option></select>
+      <label>Message</label><textarea></textarea>
+      <button class="btn" type="submit">Send</button>
+      <p class="ok">Thank you! I'll get back to you soon. (Preview only)</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Ash Rathod Clicks · Bengaluru</span><span>Preview designed by CraftedPage</span></div></footer>
+</body>
+</html>
