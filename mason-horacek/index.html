@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mason Horacek | Filmmaker, Cinema Gear & LUTs</title>
+<meta name="description" content="Cinematic filmmaking, behind-the-scenes and the gear behind every shot. Camera rigs, LUTs and guides from filmmaker Mason Horacek.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0b0d;--bg2:#121417;--bg3:#181b1f;--t:#3fd4d6;--t2:#8beaea;--w:#f3f2ef;--mu:#9a9ea6;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:clip;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--w);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.demo{background:var(--t);color:#032223;text-align:center;font-size:13px;font-weight:600;padding:7px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(10,11,13,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{text-decoration:none;font-family:Manrope;font-weight:700;font-size:18px;letter-spacing:.14em;display:flex;align-items:center;gap:10px}
+.logo i{width:10px;height:10px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 10px #ff3b3b;animation:rec 1.6s infinite}
+@keyframes rec{50%{opacity:.25}}
+.menu{display:flex;gap:26px;font-size:14.5px;font-weight:500}.menu a{text-decoration:none;color:#c9ccd2}.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 24px;border-radius:10px;background:var(--t);color:#032223;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--t2)}
+.btn.ghost{background:transparent;color:var(--w);border:1px solid rgba(255,255,255,.3)}
+.btn.sm{padding:10px 16px;font-size:14px}
+.burger{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:10px;width:44px;height:44px;font-size:18px}
+@media(max-width:900px){.menu,.nav .btn{display:none}.burger{display:grid;place-items:center}}
+.drawer{display:none;flex-direction:column;padding:4px 22px 16px}.drawer.open{display:flex}.drawer a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+
+/* hero */
+.hero{padding:56px 0 70px}
+.frame{position:relative;aspect-ratio:2.39/1;border-radius:6px;overflow:hidden;background:radial-gradient(ellipse 60% 80% at 70% 40%,rgba(255,170,90,.35),transparent 60%),linear-gradient(120deg,#1a2a2e,#0b0d10 60%,#2a1a10)}
+.frame img{object-position:center 40%}
+.frame:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,13,.85),rgba(10,11,13,.2) 65%)}
+.leak{position:absolute;left:-10%;right:-10%;top:38%;height:6px;background:linear-gradient(90deg,transparent,rgba(63,212,214,.85),transparent);filter:blur(3px);z-index:1}
+.hud{position:absolute;z-index:2;font-family:"JetBrains Mono",monospace;font-size:11.5px;color:rgba(255,255,255,.8);letter-spacing:.06em}
+.hud.tl{top:16px;left:18px}.hud.tr{top:16px;right:18px}.hud.bl{bottom:14px;left:18px}.hud.br{bottom:14px;right:18px}
+.hud.tl:before{content:"● ";color:#ff4040}
+.htxt{position:absolute;z-index:2;left:6%;top:50%;transform:translateY(-50%);max-width:560px}
+h1{font-family:Manrope,sans-serif;font-weight:600;font-size:clamp(30px,4.4vw,56px);line-height:1.1;letter-spacing:-.02em}
+h1 span{color:var(--t2)}
+.htxt p{color:#d5d7dc;font-size:17px;margin:16px 0 24px;max-width:460px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:6px;margin-top:22px}
+.stats div{padding:18px 20px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:Manrope;font-weight:600;font-size:26px;line-height:1.15}
+.stats small{color:var(--mu);font-size:13px}
+.mob{display:none}
+@media(max-width:900px){
+ .frame{aspect-ratio:4/5}.frame:after{background:linear-gradient(0deg,rgba(10,11,13,.92) 25%,rgba(10,11,13,.1) 75%)}
+ .htxt{top:auto;bottom:26px;transform:none;left:20px;right:20px}
+ .stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .stats b{font-size:19px}.leak{top:16%}.hud.br,.hud.bl{display:none}
+}
+
+section{padding:84px 0}
+.eyebrow{color:var(--t);margin-bottom:12px}
+h2{font-family:Manrope,sans-serif;font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1.15;letter-spacing:-.015em}
+h2 span{color:var(--t2)}
+.sub{color:var(--mu);font-size:17px;max-width:600px;margin-top:12px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+
+/* gear */
+.kits{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.kit{background:var(--bg2);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kit .im{aspect-ratio:16/8;position:relative;background:linear-gradient(135deg,#20282c,#0e1013)}
+.kit .im .mono{position:absolute;left:14px;top:12px;background:rgba(0,0,0,.6);padding:5px 9px;border-radius:5px;color:#e6e8ea}
+.kit .bd{padding:24px}
+.kit h3{font-family:Manrope;font-weight:600;font-size:21px}
+.kit p{color:var(--mu);font-size:15px;margin:6px 0 16px}
+.items{list-style:none;border-top:1px solid var(--line);margin-bottom:18px}
+.items li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.items li span{color:var(--mu)}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.perk{border:1px solid var(--line);border-radius:10px;padding:22px;background:var(--bg2)}
+.perk h4{font-family:Manrope;font-weight:600;font-size:17px;margin-bottom:6px}
+.perk p{color:var(--mu);font-size:14.5px;margin-bottom:14px}
+.code{display:flex;align-items:center;justify-content:space-between;border:1px dashed var(--t);border-radius:8px;padding:10px 12px;margin-bottom:12px;font-family:"JetBrains Mono",monospace;color:var(--t2)}
+.code button{background:var(--t);color:#032223;border:0;border-radius:6px;padding:6px 10px;font-weight:600;cursor:pointer;font-family:Inter}
+@media(max-width:900px){.kits,.perks{grid-template-columns:1fr}}
+
+/* guides */
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.g{text-decoration:none;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg2);display:flex;flex-direction:column;transition:border-color .2s}
+.g:hover{border-color:rgba(63,212,214,.5)}
+.g .im{aspect-ratio:16/9;background:linear-gradient(135deg,#2a2016,#0e1013)}
+.g .bd{padding:20px}
+.g .mono{color:var(--t)}
+.g h3{font-family:Manrope;font-weight:600;font-size:18px;line-height:1.35;margin:8px 0}
+.g p{color:var(--mu);font-size:14.5px}
+.note{margin-top:18px;color:var(--mu);font-size:14px;border-left:2px solid var(--t);padding-left:12px}
+@media(max-width:900px){.guides{grid-template-columns:1fr}}
+
+/* LUTs */
+.luts{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lg{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.ba{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;user-select:none;background:#111}
+.ba .pic{position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 65% 45%,rgba(255,190,120,.55),transparent 65%),linear-gradient(130deg,#3c4a4c,#1d2326 55%,#4a3524)}
+.ba .pic img{position:absolute;inset:0}
+.ba .raw{filter:saturate(.35) contrast(.8) brightness(1.08)}
+.ba .graded{filter:saturate(1.25) contrast(1.15) sepia(.18) hue-rotate(-8deg);clip-path:inset(0 0 0 50%)}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;z-index:3}
+.ba .bar:after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:16px}
+.ba .lb{position:absolute;bottom:12px;z-index:3;background:rgba(0,0,0,.6);padding:5px 9px;border-radius:5px}
+.ba .lb.l{left:12px}.ba .lb.r{right:12px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+.price{font-family:Manrope;font-weight:600;font-size:30px;margin:18px 0 6px}
+.lgl{list-style:none;margin:18px 0 24px}.lgl li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;color:#d7d9de}
+.lgl li:before{content:"→ ";color:var(--t)}
+@media(max-width:900px){.lg{grid-template-columns:1fr}}
+
+/* work */
+.reels{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:40px;border-radius:10px;overflow:hidden}
+.reel{position:relative;aspect-ratio:9/15;background:linear-gradient(160deg,#25313a,#0d0f12)}
+.reel:nth-child(2n){background:linear-gradient(160deg,#3a2a1a,#0d0f12)}
+.reel:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.8))}
+.reel .v{position:absolute;left:12px;bottom:12px;z-index:2}
+.reel .v b{display:block;font-family:Manrope;font-weight:600;font-size:20px;line-height:1.1}
+.reel .v small{font-size:12px;color:#d2d4d8}
+@media(max-width:900px){.reels{grid-template-columns:repeat(3,1fr)}}
+
+/* brands */
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.kitbox{border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding:26px}
+.kitbox .row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kitbox .row span{color:var(--mu)}
+.press{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.press span{border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px;color:#dcdee2}
+form{border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding:26px}
+form h3{font-family:Manrope;font-weight:600;font-size:20px;margin-bottom:16px}
+label{display:block;font-size:13px;color:var(--mu);margin-bottom:6px}
+input,select,textarea{width:100%;background:#0b0c0e;border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:12px 13px;color:#fff;font-family:inherit;font-size:15px;margin-bottom:14px}
+textarea{min-height:92px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%}
+.ok{display:none;color:var(--t2);font-size:14px;margin-top:12px}
+@media(max-width:900px){.bk,.two{grid-template-columns:1fr}}
+
+/* newsletter */
+.nl{border:1px solid var(--line);border-radius:12px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:radial-gradient(ellipse 60% 120% at 100% 0%,rgba(63,212,214,.1),transparent 60%),var(--bg2)}
+.nl form{border:0;padding:0;background:none;display:flex;gap:10px}
+.nl input{margin:0}
+.nl .btn{width:auto;white-space:nowrap}
+@media(max-width:900px){.nl{grid-template-columns:1fr;padding:26px}.nl form{flex-direction:column}}
+
+footer{padding:40px 0 50px;color:var(--mu);font-size:13.5px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .links{display:flex;gap:18px}
+</style>
+</head>
+<body>
+<div class="demo">Design preview for Mason Horacek by CraftedPage · Not the official website · Sample photos</div>
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><i></i>MASON HORACEK</a>
+    <nav class="menu"><a href="#gear">Gear</a><a href="#guides">Guides</a><a href="#luts">LUTs</a><a href="#work">Work</a><a href="#brands">Brands</a></nav>
+    <a class="btn sm" href="#gear">Shop my gear</a>
+    <button class="burger" onclick="document.querySelector('.drawer').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="drawer"><a href="#gear">Gear</a><a href="#guides">Guides</a><a href="#luts">LUTs</a><a href="#work">Work</a><a href="#brands">Brands</a></div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="frame">
+      <img src="https://images.pexels.com/photos/2906804/pexels-photo-2906804.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" onerror="this.remove()">
+      <div class="leak"></div>
+      <span class="hud tl">REC</span><span class="hud tr">4K · 23.98 FPS</span><span class="hud bl">S-LOG3 · ISO 800</span><span class="hud br">TC 00:12:48:07</span>
+      <div class="htxt">
+        <div class="mono eyebrow">Filmmaker · BTS · Visuals</div>
+        <h1>Cinematic stories, and <span>the gear behind them.</span></h1>
+        <p>Behind-the-scenes filmmaking from Minnesota. The rigs, settings and color I use on every shot, all in one place.</p>
+        <div class="cta"><a class="btn" href="#gear">Shop my gear</a><a class="btn ghost" href="#luts">Get the LUTs</a></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div><b>140K</b><small>followers on Instagram</small></div>
+      <div><b>21.5M</b><small>views on a single reel</small></div>
+      <div><b>Love Is Blind</b><small>Season 8 · BTS</small></div>
+      <div><b>Pro Moviemaker</b><small>Creator spotlight, 2026</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="gear" style="padding-top:30px">
+  <div class="wrap">
+    <div class="head"><div><div class="mono eyebrow">My gear</div><h2>The exact setups <span>I shoot with</span></h2><p class="sub">Every item in my two main rigs, with why I use it. Links go to my Amazon lists.</p></div></div>
+    <div class="kits">
+      <div class="kit">
+        <div class="im"><img src="https://images.pexels.com/photos/2906813/pexels-photo-2906813.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" onerror="this.remove()"><span class="mono">Kit 01</span></div>
+        <div class="bd"><h3>Handheld Cinema Rig</h3><p>The run-and-gun setup behind most of my street and BTS reels.</p>
+          <ul class="items"><li>Camera body <span>Sony FX3</span></li><li>Field monitor <span>5" daylight</span></li><li>Handle & cage <span>Top + side</span></li><li>Audio <span>On-camera shotgun</span></li></ul>
+          <a class="btn sm" href="#" onclick="return false">View list on Amazon</a></div>
+      </div>
+      <div class="kit">
+        <div class="im"><img src="https://images.pexels.com/photos/1028927/pexels-photo-1028927.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" onerror="this.remove()"><span class="mono">Kit 02</span></div>
+        <div class="bd"><h3>Stabilizer Camera Setup</h3><p>Smooth tracking shots on foot, on a board or from a car.</p>
+          <ul class="items"><li>Gimbal <span>Ring grip</span></li><li>Camera body <span>Sony FX3</span></li><li>Monitor & mount <span>Wireless</span></li><li>Power <span>V-mount</span></li></ul>
+          <a class="btn sm" href="#" onclick="return false">View list on Amazon</a></div>
+      </div>
+    </div>
+    <div class="perks">
+      <div class="perk"><h4>Lens discount</h4><p>Save on the lenses I use with my code.</p><div class="code"><span>MasonMovies</span><button onclick="this.textContent='Copied'">Copy</button></div><a class="btn sm ghost" href="https://bit.ly/4tGdOla" target="_blank" rel="noopener">Shop lenses</a></div>
+      <div class="perk"><h4>Cinematic LUTs</h4><p>The color grade from my reels, ready for your footage.</p><a class="btn sm ghost" href="#luts">See before & after</a></div>
+      <div class="perk"><h4>YouTube</h4><p>Full breakdowns, like "Recreating a Christmas Classic".</p><a class="btn sm ghost" href="https://www.youtube.com/results?search_query=Mason+Horacek" target="_blank" rel="noopener">Watch on YouTube</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="guides" style="padding-top:20px">
+  <div class="wrap">
+    <div class="mono eyebrow">Guides</div>
+    <h2>How I got <span>the shot</span></h2>
+    <p class="sub">Written breakdowns that people find on Google, each one linking to the gear used.</p>
+    <div class="guides">
+      <a class="g" href="#gear"><div class="im"><img src="https://images.pexels.com/photos/2744193/pexels-photo-2744193.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><span class="mono">Camera settings</span><h3>My Sony FX3 settings for cinematic reels</h3><p>Picture profile, frame rates and shutter, explained simply.</p></div></a>
+      <a class="g" href="#gear"><div class="im"><img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><span class="mono">Rig build</span><h3>Building a handheld cinema rig, piece by piece</h3><p>What each part does and what to buy first.</p></div></a>
+      <a class="g" href="#gear"><div class="im"><img src="https://images.pexels.com/photos/4268512/pexels-photo-4268512.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><span class="mono">Behind the scenes</span><h3>Recreating a Christmas classic on a small crew</h3><p>The shots, the lighting and the gear we used.</p></div></a>
+    </div>
+    <p class="note">Reels fade after a few days. Guide pages like these can keep bringing visitors from Google, and every visitor sees your gear links.</p>
+  </div>
+</section>
+
+<section id="luts" class="luts">
+  <div class="wrap lg">
+    <div class="ba" id="ba">
+      <div class="pic raw"><img src="https://images.pexels.com/photos/2906803/pexels-photo-2906803.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" onerror="this.remove()"></div>
+      <div class="pic graded"><img src="https://images.pexels.com/photos/2906803/pexels-photo-2906803.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" onerror="this.remove()"></div>
+      <div class="bar"></div><span class="lb l mono">Log</span><span class="lb r mono">Graded</span>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare before and after" oninput="var b=document.getElementById('ba');b.querySelector('.graded').style.clipPath='inset(0 0 0 '+this.value+'%)';b.querySelector('.bar').style.left=this.value+'%'">
+    </div>
+    <div>
+      <div class="mono eyebrow">Cinematic LUTs</div>
+      <h2>The look from <span>my reels</span></h2>
+      <p class="sub">Drag the slider to compare. Built for Sony S-Log3 and works in Premiere, DaVinci Resolve and Final Cut.</p>
+      <ul class="lgl"><li>Warm, filmic skin tones</li><li>Clean highlights for golden hour</li><li>Instant download after checkout</li></ul>
+      <a class="btn" href="https://bit.ly/4kDEEpr" target="_blank" rel="noopener">Get the LUT pack</a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="mono eyebrow">Work</div>
+    <h2>Reels that <span>reached millions</span></h2>
+    <div class="reels">
+      <div class="reel"><img src="https://images.pexels.com/photos/7383646/pexels-photo-7383646.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="v"><b>21.5M</b><small>views</small></div></div>
+      <div class="reel"><img src="https://images.pexels.com/photos/8158705/pexels-photo-8158705.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="v"><b>3.1M</b><small>views</small></div></div>
+      <div class="reel"><img src="https://images.pexels.com/photos/935969/pexels-photo-935969.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="v"><b>2.9M</b><small>views</small></div></div>
+      <div class="reel"><img src="https://images.pexels.com/photos/5933281/pexels-photo-5933281.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="v"><b>1.3M</b><small>views</small></div></div>
+      <div class="reel"><img src="https://images.pexels.com/photos/10101166/pexels-photo-10101166.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="v"><b>1.1M</b><small>views</small></div></div>
+      <div class="reel"><img src="https://images.pexels.com/photos/1391786/pexels-photo-1391786.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="v"><b>697K</b><small>views</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="brands" style="padding-top:10px">
+  <div class="wrap bk">
+    <div>
+      <div class="mono eyebrow">For brands</div>
+      <h2>Partner on <span>gear & content</span></h2>
+      <p class="sub">Camera, lens and accessory brands: here's the reach and the audience at a glance.</p>
+      <div class="kitbox" style="margin-top:26px">
+        <div class="row">Instagram followers <span>140K · verified</span></div>
+        <div class="row">Top reel <span>21.5M views</span></div>
+        <div class="row">Audience <span>Filmmakers & creators</span></div>
+        <div class="row" style="border:0">Formats <span>Reels · YouTube · Guides</span></div>
+      </div>
+      <div class="press"><span>Pro Moviemaker · Creator spotlight</span><span>Love Is Blind · Season 8 BTS</span></div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+      <h3>Brand inquiry</h3>
+      <div class="two"><div><label>Name</label><input required></div><div><label>Company</label><input required></div></div>
+      <div class="two"><div><label>Email</label><input type="email" required></div><div><label>Type</label><select><option>Gear review</option><option>Sponsored reel</option><option>YouTube integration</option><option>Other</option></select></div></div>
+      <label>Project details</label><textarea placeholder="Product, timeline and budget"></textarea>
+      <button class="btn" type="submit">Send inquiry</button>
+      <p class="ok">Thanks! Your inquiry was sent. (Preview only)</p>
+    </form>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="nl">
+      <div><div class="mono eyebrow">Newsletter</div><h2 style="font-size:clamp(22px,2.6vw,30px)">New gear, settings and <span>free presets</span>, once a month</h2></div>
+      <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed ✓'"><input type="email" required placeholder="Your email"><button class="btn" type="submit">Subscribe</button></form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Mason Horacek · As an Amazon Associate I earn from qualifying purchases.</span><span class="links"><a href="https://instagram.com/masonhoracek" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/results?search_query=Mason+Horacek" target="_blank" rel="noopener">YouTube</a></span></div></footer>
+</body>
+</html>
