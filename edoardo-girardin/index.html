@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edoardo Girardin | Ritratti di strada a Milano · Lezioni di fotografia 1-on-1</title>
+<meta name="description" content="Fermo sconosciuti a Milano e racconto le loro storie. Lezioni di fotografia 1-on-1, workshop per le strade di Milano e collaborazioni.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ec;--ink:#1c1a18;--mu:#6d665e;--terra:#b5532f;--terra2:#9a4425;--card:#fff;--line:#e4dcd0;--dark:#171514}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:clip;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+a{color:inherit}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.demo{background:var(--dark);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(246,242,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{text-decoration:none;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:25px;letter-spacing:.01em}
+.logo small{font-family:Inter;font-size:12px;color:var(--mu);font-weight:500;margin-left:8px;letter-spacing:.08em;text-transform:uppercase}
+.menu{display:flex;gap:26px;font-weight:500;font-size:15px}.menu a{text-decoration:none;color:#3f3a35}.menu a:hover{color:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 24px;border-radius:999px;background:var(--terra);color:#fff;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--terra2)}
+.btn.dark{background:var(--dark)}.btn.dark:hover{background:#34302c}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid #cfc5b6}
+.btn.sm{padding:10px 18px;font-size:14px}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;font-size:18px}
+@media(max-width:900px){.menu,.nav .btn{display:none}.burger{display:grid;place-items:center}.logo small{display:none}}
+.drawer{display:none;flex-direction:column;padding:4px 22px 16px}.drawer.open{display:flex}.drawer a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.005em}
+h1{font-size:clamp(38px,5.2vw,64px);line-height:1.05}
+h2{font-size:clamp(32px,4vw,48px);line-height:1.08}
+h1 span,h2 span{color:var(--terra)}
+.eyebrow{color:var(--terra);font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+.sub{color:var(--mu);font-size:17px;max-width:600px;margin-top:12px}
+section{padding:88px 0}
+
+/* hero */
+.hero{padding:60px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero p.lead{font-size:18px;color:#4a443e;max-width:500px;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
+.stats b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:34px;line-height:1}
+.stats small{color:var(--mu);font-size:13.5px}
+.hgrid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr 1fr;gap:12px;height:540px}
+.hgrid div{border-radius:6px;overflow:hidden;background:linear-gradient(160deg,#cdb9a3,#6e5a48)}
+.hgrid div:first-child{grid-row:span 2;background:linear-gradient(160deg,#a9b6c2,#3e4a55)}
+.hgrid div:nth-child(3){background:linear-gradient(160deg,#d7b49a,#7a4d34)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hgrid{height:420px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats b{font-size:27px}.stats small{font-size:12px}}
+
+/* storie */
+.storie{background:var(--dark);color:#f1ece5}
+.storie .sub{color:#b3aaa0}
+.storie h2 span{color:#e08a62}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:10px;margin-top:40px;grid-auto-flow:dense}
+.s{position:relative;border-radius:6px;overflow:hidden;background:linear-gradient(160deg,#5a4c40,#1f1b18)}
+.s:nth-child(3n){background:linear-gradient(160deg,#4a5560,#191c20)}
+.s.t{grid-row:span 2}
+.s img{position:absolute;inset:0;filter:saturate(.92)}
+.s:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.72))}
+.s .c{position:absolute;left:14px;right:14px;bottom:12px;z-index:2}
+.s .c b{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;line-height:1;display:block}
+.s .c small{font-size:12.5px;color:#ddd5cb}
+.series{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:center;margin-top:28px;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:22px;background:rgba(255,255,255,.03)}
+.eps{display:flex;gap:10px}
+.ep{flex:1;aspect-ratio:3/4;border-radius:6px;position:relative;overflow:hidden;background:linear-gradient(160deg,#6e5a48,#211c18)}
+.ep span{position:absolute;left:10px;bottom:8px;font-size:12px;font-weight:600;letter-spacing:.08em}
+.series h3{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;line-height:1.1}
+.series p{color:#b3aaa0;font-size:15px;margin-top:8px}
+@media(max-width:900px){.sg{grid-template-columns:1fr 1fr;grid-auto-rows:220px}.series{grid-template-columns:1fr}}
+
+/* lezioni */
+.lz{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.learn{list-style:none;margin:24px 0}
+.learn li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.learn li b{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--terra);font-weight:600;min-width:28px;line-height:1.2}
+.learn li span{font-size:15.5px}
+.learn li small{display:block;color:var(--mu);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.facts div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;text-align:center}
+.facts b{display:block;font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600}
+.facts small{color:var(--mu);font-size:12.5px}
+form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+form h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:30px;margin-bottom:6px}
+form .hint{color:var(--mu);font-size:14px;margin-bottom:18px}
+label{display:block;font-size:13px;color:var(--mu);margin-bottom:6px;font-weight:500}
+input,select,textarea{width:100%;background:#fbf9f6;border:1px solid #d9cfc1;border-radius:10px;padding:12px 13px;color:var(--ink);font-family:inherit;font-size:15px;margin-bottom:14px}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%}
+.ok{display:none;color:var(--terra);font-size:14px;margin-top:12px;font-weight:600}
+@media(max-width:900px){.lz,.two{grid-template-columns:1fr}}
+
+/* workshop */
+.wk{background:#ece4d8}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.w{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.w .im{height:200px;background:linear-gradient(160deg,#cdb9a3,#6e5a48)}
+.w:nth-child(2) .im{background:linear-gradient(160deg,#a9b6c2,#3e4a55)}
+.w:nth-child(3) .im{background:linear-gradient(160deg,#d7b49a,#7a4d34)}
+.w .bd{padding:22px;flex:1;display:flex;flex-direction:column}
+.w h3{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;line-height:1.1}
+.w p{color:var(--mu);font-size:14.5px;margin:8px 0 16px}
+.w .meta{font-size:13px;font-weight:600;color:var(--terra);margin-bottom:14px}
+.w .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:900px){.wg{grid-template-columns:1fr}}
+
+/* cammino */
+.cm{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.cmimg{aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:linear-gradient(170deg,#c9d6df 0%,#d8c7a0 55%,#9a8a5c 100%)}
+.wl{display:flex;gap:10px;max-width:460px;margin-top:24px}
+.wl input{margin:0;border-radius:999px}
+.wl .btn{white-space:nowrap}
+@media(max-width:900px){.cm{grid-template-columns:1fr}.wl{flex-direction:column}}
+
+/* collab */
+.kit{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.k{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.k b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:36px;line-height:1;color:var(--terra)}
+.k small{color:var(--mu);font-size:14px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
+.brands span{border:1px solid #cfc5b6;border-radius:999px;padding:8px 14px;font-size:14px}
+.brands em{font-style:normal;color:var(--mu);font-size:14px;margin-right:6px}
+@media(max-width:900px){.kit{grid-template-columns:1fr 1fr}}
+
+/* contatti */
+.ct{background:var(--dark);color:#f1ece5}
+.ct h2 span{color:#e08a62}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.cl{display:grid;gap:12px;margin-top:24px}
+.cl a{display:flex;gap:14px;align-items:center;text-decoration:none;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:12px;padding:14px 16px}
+.cl i{font-style:normal;width:38px;height:38px;border-radius:10px;background:var(--terra);color:#fff;display:grid;place-items:center;font-weight:600;flex:none;font-size:13px}
+.cl small{display:block;color:#b3aaa0;font-size:12.5px}
+@media(max-width:900px){.cg{grid-template-columns:1fr}}
+footer{padding:34px 0;color:var(--mu);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="demo">Anteprima di design per Edoardo Girardin a cura di CraftedPage · Non è il sito ufficiale · Foto di esempio</div>
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">Edoardo Girardin<small>Milano</small></a>
+    <nav class="menu"><a href="#storie">Storie</a><a href="#lezioni">Lezioni 1-on-1</a><a href="#workshop">Workshop</a><a href="#cammino">Il Cammino</a><a href="#collaborazioni">Collaborazioni</a></nav>
+    <a class="btn sm" href="#lezioni">Prenota una lezione</a>
+    <button class="burger" onclick="document.querySelector('.drawer').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="drawer"><a href="#storie">Storie</a><a href="#lezioni">Lezioni 1-on-1</a><a href="#workshop">Workshop</a><a href="#cammino">Il Cammino</a><a href="#collaborazioni">Collaborazioni</a><a href="#contatti">Contatti</a></div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Ritratti di strada · Milano</div>
+      <h1>Fermo sconosciuti a Milano e <span>racconto le loro storie.</span></h1>
+      <p class="lead">Persone vere, volti che si ricordano, storie che restano. E se vuoi imparare a farlo anche tu, vieni con me: ti insegno a scattare.</p>
+      <div class="cta"><a class="btn" href="#lezioni">Prenota una lezione 1-on-1</a><a class="btn ghost" href="#storie">Guarda le storie</a></div>
+      <div class="stats">
+        <div><b>301K</b><small>follower su Instagram</small></div>
+        <div><b>16,5M</b><small>visualizzazioni su un video</small></div>
+        <div><b>Milano</b><small>e il mondo</small></div>
+      </div>
+    </div>
+    <div class="hgrid">
+      <div><img src="https://images.pexels.com/photos/1391786/pexels-photo-1391786.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" onerror="this.remove()"></div>
+      <div><img src="https://images.pexels.com/photos/2906803/pexels-photo-2906803.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" onerror="this.remove()"></div>
+      <div><img src="https://images.pexels.com/photos/935969/pexels-photo-935969.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" onerror="this.remove()"></div>
+    </div>
+  </div>
+</section>
+
+<section id="storie" class="storie">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#e08a62">Storie</div>
+    <h2>Ogni volto <span>ha una storia</span></h2>
+    <p class="sub">Un incontro per strada, una domanda, un ritratto. Le storie che milioni di persone hanno guardato.</p>
+    <div class="sg">
+      <div class="s t"><img src="https://images.pexels.com/photos/2906804/pexels-photo-2906804.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" onerror="this.remove()"><div class="c"><b>16,5M</b><small>visualizzazioni</small></div></div>
+      <div class="s"><img src="https://images.pexels.com/photos/7383646/pexels-photo-7383646.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="c"><b>1,5M</b><small>visualizzazioni</small></div></div>
+      <div class="s"><img src="https://images.pexels.com/photos/8158705/pexels-photo-8158705.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="c"><b>791K</b><small>visualizzazioni</small></div></div>
+      <div class="s"><img src="https://images.pexels.com/photos/8158356/pexels-photo-8158356.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="c"><b>414K</b><small>visualizzazioni</small></div></div>
+      <div class="s t"><img src="https://images.pexels.com/photos/8158880/pexels-photo-8158880.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" onerror="this.remove()"><div class="c"><b>190K</b><small>visualizzazioni</small></div></div>
+      <div class="s"><img src="https://images.pexels.com/photos/8158881/pexels-photo-8158881.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="c"><b>125K</b><small>visualizzazioni</small></div></div>
+      <div class="s"><img src="https://images.pexels.com/photos/8920033/pexels-photo-8920033.jpeg?auto=compress&cs=tinysrgb&w=500" alt="" onerror="this.remove()"><div class="c"><b>84,6K</b><small>visualizzazioni</small></div></div>
+    </div>
+    <div class="series">
+      <div class="eps"><div class="ep"><span>EP 1</span></div><div class="ep"><span>EP 2</span></div><div class="ep"><span>EP 3</span></div></div>
+      <div><div class="eyebrow" style="color:#e08a62">La serie</div><h3>Da sconosciuti ad amici</h3><p>Ogni episodio parte da un incontro casuale e diventa un'amicizia. Tutti gli episodi, in ordine, in un unico posto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="lezioni">
+  <div class="wrap lz">
+    <div>
+      <div class="eyebrow">Lezioni 1-on-1</div>
+      <h2>Vieni con me, <span>ti insegno a scattare</span></h2>
+      <p class="sub">Una lezione privata per le strade di Milano. Impari sul campo, con la tua fotocamera, come nascono i ritratti che vedi nei miei video.</p>
+      <ul class="learn">
+        <li><b>1</b><span>Fermare uno sconosciuto<small>Come avvicinarsi con rispetto e mettere a proprio agio le persone.</small></span></li>
+        <li><b>2</b><span>Luce e sfondo<small>Trovare la luce giusta in città, a ogni ora del giorno.</small></span></li>
+        <li><b>3</b><span>Impostazioni e obiettivi<small>Le scelte tecniche dietro un ritratto naturale.</small></span></li>
+        <li><b>4</b><span>Raccontare la storia<small>Dalla foto al racconto: come dare voce alle persone.</small></span></li>
+      </ul>
+      <div class="facts"><div><b>Milano</b><small>per strada</small></div><div><b>1-on-1</b><small>solo tu ed io</small></div><div><b>Ogni livello</b><small>dal principiante in su</small></div></div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+      <h3>Prenota la tua lezione</h3>
+      <p class="hint">Scegli una data: ti rispondo con disponibilità e prezzo.</p>
+      <div class="two"><div><label>Nome</label><input required></div><div><label>Email</label><input type="email" required></div></div>
+      <div class="two"><div><label>Data preferita</label><input type="date"></div><div><label>Livello</label><select><option>Principiante</option><option>Intermedio</option><option>Avanzato</option></select></div></div>
+      <label>Che fotocamera usi?</label><input placeholder="Es. mirrorless, reflex, smartphone">
+      <label>Cosa vorresti imparare?</label><textarea></textarea>
+      <button class="btn" type="submit">Invia la richiesta</button>
+      <p class="ok">Grazie! Ti risponderò al più presto. (Solo anteprima)</p>
+    </form>
+  </div>
+</section>
+
+<section id="workshop" class="wk">
+  <div class="wrap">
+    <div class="eyebrow">Workshop</div>
+    <h2>Impara <span>in gruppo</span></h2>
+    <p class="sub">Uscite fotografiche e workshop per chi vuole scattare ritratti di strada insieme ad altri appassionati.</p>
+    <div class="wg">
+      <div class="w"><div class="im"><img src="https://images.pexels.com/photos/2744193/pexels-photo-2744193.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><div class="meta">Photo walk · Milano</div><h3>Ritratti al centro di Milano</h3><p>Un pomeriggio tra le vie del centro, alla ricerca di volti e storie.</p><a class="btn sm" href="#contatti">Avvisami</a></div></div>
+      <div class="w"><div class="im"><img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><div class="meta">Workshop · Weekend</div><h3>Dalla foto alla storia</h3><p>Due giorni tra scatto, intervista e montaggio del racconto.</p><a class="btn sm" href="#contatti">Avvisami</a></div></div>
+      <div class="w"><div class="im"><img src="https://images.pexels.com/photos/1028927/pexels-photo-1028927.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" onerror="this.remove()"></div><div class="bd"><div class="meta">Per aziende e scuole</div><h3>Workshop su misura</h3><p>Team building creativi e lezioni per scuole di fotografia.</p><a class="btn sm" href="#contatti">Chiedi info</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="cammino">
+  <div class="wrap cm">
+    <div class="cmimg"><img src="https://images.pexels.com/photos/4268512/pexels-photo-4268512.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" onerror="this.remove()"></div>
+    <div>
+      <div class="eyebrow">Il Cammino</div>
+      <h2>Un passo, <span>un volto, una storia</span></h2>
+      <p class="sub">Il racconto del Cammino a piedi, tappa dopo tappa, con le persone incontrate lungo la strada. Un diario da guardare e, un giorno, da sfogliare.</p>
+      <form class="wl" style="padding:0;background:none;border:0" onsubmit="event.preventDefault();this.querySelector('button').textContent='Sei in lista ✓'"><input type="email" required placeholder="La tua email"><button class="btn dark" type="submit">Avvisami per il libro</button></form>
+    </div>
+  </div>
+</section>
+
+<section id="collaborazioni" style="padding-top:20px">
+  <div class="wrap">
+    <div class="eyebrow">Collaborazioni</div>
+    <h2>Per i brand: <span>storie che si guardano</span></h2>
+    <p class="sub">Contenuti autentici, girati per strada con persone vere. Perfetti per smartphone, fotocamere, moda e turismo.</p>
+    <div class="kit">
+      <div class="k"><b>301K</b><small>follower su Instagram</small></div>
+      <div class="k"><b>16,5M</b><small>visualizzazioni sul video migliore</small></div>
+      <div class="k"><b>1,5M</b><small>visualizzazioni su un altro video</small></div>
+      <div class="k"><b>IT</b><small>pubblico italiano e internazionale</small></div>
+    </div>
+    <div class="brands"><em>Ha già collaborato con:</em><span>realme</span></div>
+    <div class="cta" style="margin-top:26px"><a class="btn dark" href="#contatti">Proponi una collaborazione</a><a class="btn ghost" href="#contatti">Richiedi il media kit</a></div>
+  </div>
+</section>
+
+<section id="contatti" class="ct">
+  <div class="wrap cg">
+    <div>
+      <div class="eyebrow" style="color:#e08a62">Contatti</div>
+      <h2>Scrivimi, <span>raccontiamo una storia</span></h2>
+      <p style="color:#d6cec4;margin-top:12px;font-size:17px">Lezioni, workshop, collaborazioni o semplicemente un saluto.</p>
+      <div class="cl">
+        <a href="https://instagram.com/edoardo_girardin" target="_blank" rel="noopener"><i>IG</i><span><small>Instagram</small><b>@edoardo_girardin</b></span></a>
+        <a href="https://www.threads.net/@edoardo_girardin" target="_blank" rel="noopener"><i>@</i><span><small>Threads</small><b>@edoardo_girardin</b></span></a>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+      <h3>Invia un messaggio</h3>
+      <div class="two"><div><label>Nome</label><input required></div><div><label>Email</label><input type="email" required></div></div>
+      <label>Argomento</label><select><option>Lezione 1-on-1</option><option>Workshop</option><option>Collaborazione con un brand</option><option>Altro</option></select>
+      <label>Messaggio</label><textarea></textarea>
+      <button class="btn" type="submit">Invia</button>
+      <p class="ok">Grazie! Ti risponderò presto. (Solo anteprima)</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Edoardo Girardin · Milano</span><span>Anteprima di CraftedPage</span></div></footer>
+</body>
+</html>
